@@ -1,6 +1,6 @@
 target/
 dist/
-songs/
+/songs/
 Old version */
 settings.json
 library.json
