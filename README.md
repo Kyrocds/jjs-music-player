@@ -7,7 +7,7 @@ Pick a song, click into the game, press your hotkey. The app presses the right k
 
 ## Install
 
-1. Get **`Install Music Player.exe`** from [Releases](../../releases).
+1. Download [**Install Music Player.exe**](../../raw/main/Install%20Music%20Player.exe).
 2. Open it. It asks where to install and shows at the end where every file is.
 3. Start Music Player.
 
