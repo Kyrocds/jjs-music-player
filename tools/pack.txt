@@ -1,0 +1,648 @@
+# Hand-written knowledge. n names, w short or unclear names, c characters, g first names (count with "theme" and the like), s songs, t songs that also exist elsewhere, a composers and singers
+@JoJo's Bizarre Adventure|anime
+n JoJo;Jojos;Jojo's;JJBA;JoJo no Kimyou na Bouken;JoJos Bizarre Adventure;Bizarre Adventure;Phantom Blood;Battle Tendency;Stardust Crusaders;Diamond is Unbreakable;Golden Wind;Vento Aureo;Stone Ocean;Steel Ball Run;JoJolion;JoJolands;Eyes of Heaven;ジョジョ;ジョジョの奇妙な冒険;黄金の風;Jotaro vs Dio;All Star Battle
+w SBR;DIU;Part 5;JJBA OST
+c Jonathan Joestar;Joseph Joestar;Jotaro Kujo;Josuke Higashikata;Giorno Giovanna;Jolyne Cujoh;Jolyne Kujo;Johnny Joestar;Gyro Zeppeli;Dio Brando;Will Zeppeli;Caesar Zeppeli;Lisa Lisa;Robert Speedwagon;Rudol von Stroheim;Muhammad Avdol;Noriaki Kakyoin;Jean Pierre Polnareff;Hol Horse;Vanilla Ice Cream;Daniel D'Arby;Terence D'Arby;Koichi Hirose;Okuyasu Nijimura;Rohan Kishibe;Yoshikage Kira;Kira Yoshikage;Yukako Yamagishi;Bruno Bucciarati;Bruno Buccellati;Leone Abbacchio;Guido Mista;Narancia Ghirga;Pannacotta Fugo;Trish Una;Risotto Nero;Vinegar Doppio;Ermes Costello;Foo Fighters Stone Ocean;Weather Report Stone Ocean;Narciso Anasui;Enrico Pucci;Father Pucci;Diego Brando;Funny Valentine;Lucy Steel;Hot Pants;Gappy;Yasuho Hirose;Killer Queen Stand;Star Platinum;The World Stand;Za Warudo;Crazy Diamond;Gold Experience Requiem;Gold Experience;King Crimson Stand;Made in Heaven;Silver Chariot;Hermit Purple;Hierophant Green;Magician's Red;Sheer Heart Attack;Heavens Door;Sticky Fingers;Sex Pistols Stand;Moody Blues Stand;Purple Haze Stand;Aerosmith Stand;Stone Free;Whitesnake Stand;Tusk Act 4;Tusk Act;D4C;Dirty Deeds Done Dirt Cheap;Ball Breaker;Iggy the Fool;Pillar Men;Wamuu;Kars;Esidisi;Santana Pillar Man;Passione;Kujo Jotaro;Higashikata Josuke;Kishibe Rohan;Speedwagon
+g Giorno;Jotaro;Josuke;Jolyne;Dio;Diavolo;Bucciarati;Bruno;Mista;Narancia;Abbacchio;Fugo;Trish;Doppio;Kira;Kakyoin;Polnareff;Avdol;Rohan;Koichi;Okuyasu;Yukako;Jonathan;Joseph;Caesar;Pucci;Anasui;Ermes;Gyro;Diego;Valentine;Stroheim;Zeppeli;Joestar;Kujo;Requiem;Johnny
+s Il Vento d'Oro;Il Vento Doro;Giorno's Theme;Giornos Theme;Giorno Theme;Fighting Gold;Bloody Stream;Sono Chi no Sadame;JoJo Sono Chi no Sadame;Stand Proud;Sono Chi no Kioku;Jojo Sono Chi no Kioku End of the World;Crazy Noisy Bizarre Town;Chase;Great Days;Great Days Units;Uragirimono no Requiem;Traitor's Requiem;Traitors Requiem;Diavolo's Theme;Heaven's Falling Down;Heavens Falling Down;Awaken Pillar Men;Awaken;Overdrive;Avalon Pillar Men;Vento Aureo Theme;Dio's World;Dios World;Dio's Theme;Jotaro's Theme;Josuke's Theme;Josukes Theme;Diamond is Unbreakable Theme;Diamond Records;Killer Kira Yoshikage;Killer;Kira's Theme;Kiras Theme;Jolyne's Theme;Jolynes Theme;Stone Ocean Theme;Pucci's Theme;Puccis Theme;Made in Heaven Theme;Bucciarati's Theme;Lamento di Bucciarati;Torture Dance;Canzoni Preferite;Gang Star;Golden Wind Theme;Distant Dreamer JoJo;Oingo Boingo Brothers;Aku Yaku Kyousoukyoku;Noble Pope;Stardust Crusaders Theme;Finishing Move;Overdrive JoJo;Propaganda JoJo;Il Vento;Holy Steel Ball Run;Dance with Steel Ball Run;Shinu ka Ikiru ka
+t Roundabout;Walk Like an Egyptian;Last Train Home;I Want You Savage Garden;Freek'n You;Freekn You;Modern Crusaders;Distant Dreamer
+a Yugo Kanno;Taku Iwasaki;Coda;Hiroaki Tommy Tominaga;Batta;Jin Hashimoto;Karen Aoki;Daisuke Hasegawa;Ichigo from Kishida Kyoudan;sana;Kroi
+@Cyberpunk|game
+n Cyberpunk;Cyberpunk 2077;Cyberpunk Edgerunners;CP2077;CP 2077;Edgerunners;Phantom Liberty;Night City;Arasaka;サイバーパンク
+c Johnny Silverhand;Judy Alvarez;Panam Palmer;Jackie Welles;Adam Smasher;Lucyna Kushinada;David Martinez;Goro Takemura;Yorinobu Arasaka;Kerry Eurodyne;Rogue Amendiares;Alt Cunningham;Viktor Vektor;Evelyn Parker;Solomon Reed;Songbird So Mi;Rosalind Myers;Kiwi Edgerunners;Saburo Arasaka;Samurai Cyberpunk
+g Silverhand;Judy;Panam;Jackie;Smasher;Lucy;Rebecca;Takemura;Kerry;Songbird;Maine;Militech;Netrunner;Braindance
+s I Really Want to Stay at Your House;Stay at Your House;Never Fade Away;Chippin In;The Ballad of Buck Ravers;Black Dog Samurai;Archangel Samurai;A Like Supreme;Rebel Path;The Rebel Path;V Cyberpunk;Extraction Action;Wushu Dolls;Patri(di)ots;Cloudy Day Cyberpunk;Been Good to Know Ya;Major Crimes;Hole in the Sun;Resist and Disorder;No Save Point;Dirty Roses;Friday Night Fire Fight;Slider Cyberpunk;Night City Aliens;Ponpon Shit;Pon Pon Shit;Who's Ready for Tomorrow;History Gorillaz Cyberpunk;Outsider No More;Cyberwildlife Park;The Voice in My Head;Bells of Laguna Bend;Atlantis Lucy;The Sacred and the Profane;Trauma Cyberpunk;Mining Minds;Scavengers Cyberpunk;Let You Down;This Fffire;Phantom Liberty Theme
+a P.T. Adamczyk;PT Adamczyk;Marcin Przybylowicz;Samurai Refused;Let's Eat Grandma;Rosa Walton;Hallie Coggins;Dawid Podsiadlo
+@Undertale|game
+n Undertale;Under Tale;Undertale Yellow;Underswap;Underfell;Undertale AU;Dusttale;Horrortale;Undertale OST;アンダーテール
+c Sans the Skeleton;Papyrus Undertale;Asriel Dreemurr;Toriel Dreemurr;Asgore Dreemurr;Mad Dummy;Mettaton;Mettaton EX;Mettaton NEO;Alphys;Undyne;Undyne the Undying;Flowey;Omega Flowey;Photoshop Flowey;Napstablook;Muffet;Burgerpants;W D Gaster;WD Gaster;Gaster;Temmie;Asriel;Toriel;Asgore;Frisk Undertale;Chara Undertale;Dr Alphys;So Sorry Undertale;Annoying Dog;Ink Sans;Error Sans;Nightmare Sans
+g Sans;Papyrus;Frisk;Chara;Temmie;Clover;Ceroba;Martlet
+s Megalovania;Mega Lo Vania;Megalovenia;ASGORE;Bergentruckung;Hopes and Dreams;Save the World;His Theme;Once Upon a Time Undertale;Fallen Down;Fallen Down Reprise;Your Best Friend;Ruins Undertale;Enemy Approaching;Ghost Fight;Heartache;Snowdin Town;Snowy;Shop Undertale;Bonetrousle;Dating Start;Dating Tense;Dating Fight;NGAHHH;Spear of Justice;Waterfall Undertale;Temmie Village;Tem Shop;Dummy;Death by Glamour;Spider Dance;Metal Crusher;CORE Undertale;Another Medium;It's Raining Somewhere Else;Hotel Undertale;Can You Really Call This a Hotel;Alphys Theme;Undyne Theme;Battle Against a True Hero;Finale Undertale;Your Best Nightmare;Bring It In Guys;Undertale Main Theme;Barrier Undertale;Amalgam;Amalgamate;But the Earth Refused to Die;Burn in Despair;An Ending;Last Goodbye;Stronger Monsters;Song That Might Play When You Fight Sans;Memory Undertale;Reunited;Respite;Uwa So Temperate;Uwa So Heats Up;Uwa So Holiday;Oh One True Love;Stronger than You Sans;Megalobrainiac;Megalostrikeback;Strongest Monsters;Enemy Retreating;Quiet Water;Dogsong;Dog Song;Sans Theme;Good Night Undertale;She's Playing Piano;Here We Are Undertale;CORE Approach;Pathetic House;Ooo
+a Toby Fox
+@Deltarune|game
+n Deltarune;Delta Rune;Deltarune Chapter 2;Deltarune Chapter 3;Deltarune Chapter 4;Deltarune OST;デルタルーン
+c Spamton;Spamton NEO;Spamton G Spamton;Ralsei;Jevil;Lancer Deltarune;Rouxls Kaard;Noelle Holiday;Berdly;Queen Deltarune;Kris Deltarune;Susie Deltarune;Tenna;Mr Ant Tenna;Mr Tenna;Roaring Knight;The Roaring Knight;King of Spades Deltarune;Gerson Boom;Jackenstein;Sweet Cap'n Cakes;Tasque Manager;Seam Deltarune;Mike Deltarune;Dess Holiday
+g Kris;Susie;Lancer;Noelle;Queen;Gerson
+s Big Shot;Rude Buster;The World Revolving;World Revolving;Field of Hopes and Dreams;Chaos King;Vs Susie;Vs Lancer;Lancer Theme;Dont Forget;Don't Forget;Legend Deltarune;The Legend Deltarune;Lantern;Scarlet Forest;Quiet Autumn;Cyber Battle;Cyber Battle Solo;A Cyber's World;A Cybers World;Cybers World;Smart Race;Attack of the Killer Queen;Welcome to the City;Now's Your Chance to Be A;Nows Your Chance to Be A;NOW'S YOUR CHANCE TO BE A;Spamton Theme;Dialtone;Its TV Time;It's TV Time;TV Time;TV World;Black Knife;Burning Eyes;Guardian Deltarune;Raise Up Your Bat;Raise Up Your Bat Deltarune;Ruder Buster;Doom Board;Pumpkin Boss;Hammer of Justice;The Third Sanctuary;Dark Sanctuary;Knock You Down;Knock You Down Deltarune;The Holy Deltarune;Gallery Deltarune;Pandora Palace;Lost Girl Deltarune;Girl Next Door Deltarune;Ferris Wheel;My Castle Town;Until Next Time;Before the Story;Cool Mixtape;Checker Dance;Hip Shop;Fanfare from Rose of Pharaoh;Man Deltarune;From Now On Battle 2;Friendship Deltarune;Glowing Snow;Acid Tunnel of Love;Card Castle;You Can Always Come Home;Empty Town;Weird Birds;Another Him;Beginning Deltarune;Thrash Machine;SWORD Deltarune;Crickets Deltarune;Digital Roots;Sound Studio Deltarune;A Real Boy;KEYGEN;Heavens Hell Deltarune;Basement Deltarune
+a Toby Fox;Laura Shigihara
+@Touhou|game
+n Touhou;Touhou Project;Toho Project;Scarlet Devil Mansion;Embodiment of Scarlet Devil;Perfect Cherry Blossom;Imperishable Night;Mountain of Faith;Subterranean Animism;Undefined Fantastic Object;東方;東方Project;東方紅魔郷
+c Reimu Hakurei;Marisa Kirisame;Flandre Scarlet;Remilia Scarlet;Sakuya Izayoi;Cirno;Patchouli Knowledge;Hong Meiling;Alice Margatroid;Yuyuko Saigyouji;Youmu Konpaku;Yukari Yakumo;Ran Yakumo;Koishi Komeiji;Satori Komeiji;Utsuho Reiuji;Okuu;Sanae Kochiya;Aya Shameimaru;Fujiwara no Mokou;Kaguya Houraisan;Eirin Yagokoro;Reisen Udongein;Nue Houjuu;Suika Ibuki;Kokoro Hata;Mima Touhou;Rumia;Hina Kagiyama;Momiji Inubashiri;Nitori Kawashiro;Junko Touhou;Clownpiece;Tenshi Hinanawi;Seija Kijin;Kanako Yasaka;Suwako Moriya;Yuuka Kazami
+g Flandre;Remilia;Reimu;Marisa;Sakuya;Koishi;Yuyuko;Youmu;Satori;Mokou
+s Bad Apple;Bad Apple!!;UN Owen Was Her;U.N. Owen Was Her?;Septette for a Dead Princess;Septette for the Dead Princess;Flight of the Bamboo Cutter;Lunar Clock Luna Dial;Night of Nights;Necrofantasia;Necrofantasy;Native Faith;Border of Life;Hartmann's Youkai Girl;Hartmanns Youkai Girl;Beloved Tomboyish Girl;Cirno's Perfect Math Class;Perfect Math Class;Solar Sect of Mystic Wisdom;Nuclear Fusion Touhou;Reach for the Moon Immortal Smoke;Pure Furies;Shanghai Teahouse;Shanghai Alice of Meiji 17;Locked Girl;Lunatic Eyes;Lunatic Princess;Maiden's Capriccio;Love Colored Master Spark;Love-Colored Master Spark;Doll Judgment;Mystic Oriental Dream;Emotional Skyscraper;Cosmic Mind;Heian Alien;Broken Moon;Last Remote;Faith is for the Transient People;Fall of Fall;The Gensokyo the Gods Loved;Green-Eyed Jealousy;Plain Asia;Ghostly Band;Phantom Ensemble;Eternal Shrine Maiden;Voyage 1969;Voyage 1970;Extend Ash;Senbonzakura Touhou;Marisa Stole the Precious Thing;Marisa Stole My Precious Thing;Help Me Eirin;Tomboyish Girl in Love;Apparitions Stalk the Night;The Lost Emotion;Kid's Festival;Welcome to Youkai Temple;Satori Maiden;Corpse Voyage;Complete Darkness;Little Princess Touhou;Mermaid from the Uncharted Land;Primordial Beat;Pierrot of the Star-Spangled Banner
+a ZUN;Alstroemeria Records;Nomico;Beatmario;IOSYS;COOL&CREATE
+@Persona|game
+n Persona;Persona 3;Persona 4;Persona 5;Persona 6;P3R;P5R;P4G;P3FES;P5;Persona 3 Reload;Persona 5 Royal;Persona 4 Golden;Persona 5 Strikers;Persona Q;Persona 5 Tactica;Phantom Thieves;Shin Megami Tensei Persona;ペルソナ
+w P3;P4
+c Makoto Yuki;Aigis;Mitsuru Kirijo;Yukari Takeba;Junpei Iori;Akihiko Sanada;Fuuka Yamagishi;Shinjiro Aragaki;Koromaru;Yu Narukami;Chie Satonaka;Yukiko Amagi;Kanji Tatsumi;Rise Kujikawa;Naoto Shirogane;Nanako Dojima;Ryuji Sakamoto;Ann Takamaki;Yusuke Kitagawa;Makoto Niijima;Futaba Sakura;Haru Okumura;Goro Akechi;Sumire Yoshizawa;Kasumi Yoshizawa;Takuto Maruki;Ren Amamiya;Akira Kurusu;Morgana Persona;Izanami;Yaldabaoth;Igor Velvet Room;Nyx Avatar;Tohru Adachi;Ryoji Mochizuki
+g Aigis;Akechi;Maruki;Joker;Mitsuru;Morgana;Futaba;Nyx
+s Last Surprise;Life Will Change;Rivers in the Desert;Beneath the Mask;Wake Up Get Up Get Out There;Colors Flying High;Take Over Persona;No More What Ifs;I Believe Persona;Throw Away Your Mask;The Whims of Fate;Whims of Fate;Blooming Villain;Keeper of Lust;Tokyo Daylight;Price Persona;Layer Cake;Hoshi to Bokura to;Jaldabaoth;Yaldabaoth Our Beginning;Swear to My Bones;Our Light;Our Beginning;Phantom Persona;Will Power;Tokyo Emergency;Mass Destruction;Burn My Dread;Memories of You;Kimi no Kioku;When the Moon's Reaching Out Stars;Moon's Reaching Out Stars;Color Your Night;It's Going Down Now;Its Going Down Now;Full Moon Full Life;Want to Be Close;Changing Seasons;Iwatodai Dorm;Paulownia Mall;Tartarus;The Battle for Everyone's Souls;Battle for Everyones Souls;Master of Tartarus;Master of Shadow;Wiping All Out;Soul Phrase;A Way of Life Persona;Heartful Cry;Adachi's Theme;Reach Out to the Truth;Reach Out to the Truth First Battle;Pursuing My True Self;Time to Make History;I'll Face Myself;Ill Face Myself;Heartbeat Heartbreak;Your Affection;Shadow World;Specialist;Signs of Love;Backside of the TV;Never More;Heaven Persona;A New World Fool;The Almighty;The Genesis;SMILE Persona;Snowflakes;Electronica in Velvet Room;Aria of the Soul;Poem for Everyone's Souls;The Poem for Everyone's Souls;Dance Persona;Disconnected;Don't Persona;Alright Persona;Gentle Madman;Ideal and the Real;Out of Kindness;Sunset Bridge;With the Stars and Us;You Are Stronger;Axe to Grind;What You Wish For;Counterstrike
+a Shoji Meguro;Lyn Inaizumi;Lyn;Yumi Kawamura;Shihoko Hirata;Azumi Takahashi;Lotus Juice;Atsushi Kitajoh;Ryota Kozuka
+@Shin Megami Tensei|game
+n Shin Megami Tensei;Megami Tensei;SMT;Nocturne SMT;Digital Devil Saga;Soul Hackers;Metaphor ReFantazio;Metaphor Refantazio;Catherine Full Body;真・女神転生
+c Demi-fiend;Raidou Kuzunoha;Jack Frost SMT
+s Battle B2;Fiend Battle;Warriors in Arms;Warriors in Valor;Hunting for Your Dream
+@Plants vs. Zombies|game
+n Plants vs Zombies;Plants vs. Zombies;Plants versus Zombies;Plants Vs Zombies 2;PvZ;PvZ2;PvZ 2;植物大战僵尸
+c Crazy Dave;Dr Zomboss;Zomboss;Peashooter;Wall-nut;Chomper;Gargantuar;Zombotany;Sunflower Plants vs Zombies;Cob Cannon
+s Brainiac Maniac;Zombies on Your Lawn;Grasswalk;Moongrains;Loonboon;Watery Graves;Rigor Mormist;Graze the Roof;Ultimate Battle;Cerebrawl;Zen Garden;Choose Your Seeds;Crazy Dave Intro Theme;Crazy Daves Theme;Loon Boon;Zombotany Theme;Jurassic Marsh;Neon Mixtape Tour;Big Wave Beach;Frostbite Caves;Wild West PvZ;Far Future PvZ;Dark Ages PvZ
+a Laura Shigihara;Peter McConnell
+@Doors|game
+n Doors OST;Roblox Doors;Doors Roblox;Doors Hotel;The Hotel Doors;Doors Floor 2;The Mines Doors
+c Seek Doors;Figure Doors;Ambush Doors;El Goblino;Screech Doors;Guiding Light Doors;Halt Doors
+s Dawn of the Doors;Here I Come;Elevator Jam;Elevator Jammed;Unhinged Doors;Guiding Light;Jeff's Jingle;Jeffs Jingle;Curious Light;Make Haste;Ready or Not Doors;Usurper;Oh Here It Comes;Final Breath Doors
+a LSPLASH;Lightning_Splash
+@Roblox|game
+n Roblox;Grace Roblox;Pressure Roblox;Forsaken Roblox;Blox Fruits;Tower Defense Simulator;TDS Roblox;Phigros Roblox;Evade Roblox;Item Asylum;Regretevator;Deepwoken;Arsenal Roblox;Blade Ball;Block Tales;Decaying Winter;Phighting;Robeats;Adopt Me;Brookhaven
+c Builderman;Noob Roblox;1x1x1x1;Guest 1337;Coolkidd;c00lkidd;John Doe Forsaken
+s Raining Tacos;Crab Rave Roblox;Sebastian's Theme;Oof Roblox
+@Minecraft|game
+n Minecraft;Mine Craft;Volume Alpha;Volume Beta;C418;A Minecraft Movie;マインクラフト
+c Herobrine;Ender Dragon;Steve Minecraft;Creeper Minecraft;Enderman;Notch Minecraft
+s Sweden;Wet Hands;Mice on Venus;Subwoofer Lullaby;Living Mice;Moog City;Moog City 2;Haggstrom;Minecraft Theme;Dry Hands;Clark;Danny;Oxygene;Excuse;Droopy Likes Ricochet;Droopy Likes Your Face;Dog C418;Cat C418;Aria Math;Beginning C418;Beginning 2;Taswell;Dreiton;Haunt Muskie;Biome Fest;Blind Spots;Floating Trees;Alpha C418;Pigstep;Otherside;Creator Music Box;Precipice;Relic Minecraft;Infinite Amethyst;Stand Tall;Left to Bloom;Ancestry;Wending;An Ordinary Day;Comforting Memories;One More Day;Rubedo;Chrysopoeia;So Below;Firebugs;Labyrinthine;Aerie;Mellohi;Stal;Strad;Mall Minecraft;Blocks Minecraft;Chirp;Far Minecraft;Creeper Aw Man;Revenge Minecraft;Revenge Creeper;Fallen Kingdom;Lava Chicken;Steve's Lava Chicken;Steves Lava Chicken;Minecraft Calm;Minecraft Disc;Don't Mine at Night;Dragon Fish;Shuniji;Axolotl Minecraft;Featherfall;Watcher Minecraft;Puzzlebox;Komorebi;Yakusoku;Pokopoko;Deeper Minecraft;Eld Unknown;Endless Minecraft;Tears Minecraft
+a C418;Lena Raine;Daniel Rosenfeld;Kumi Tanioka;Aaron Cherof;Amos Roddy;CaptainSparklez
+@Super Mario|game
+n Super Mario;Mario Bros;Mario Kart;Mario Party;Mario Galaxy;Super Mario 64;SM64;Mario 64;Super Mario World;Super Mario Odyssey;Paper Mario;Mario & Luigi;New Super Mario Bros;Luigi's Mansion;Luigis Mansion;Yoshi's Island;Yoshis Island;Wario Land;WarioWare;Mario RPG;Super Mario RPG;Bowser's Inside Story;Super Mario Sunshine;SMB;SMB3;Super Paper Mario;Thousand Year Door;Mario's Madness;スーパーマリオ;マリオ
+c Bowser;Princess Peach;Rosalina;Waluigi;Koopa Troopa;King Boo;Dry Bones;Bowser Jr;Count Bleck;Fawful;Culex;Dimentio;Princess Daisy;Professor Layton Mario;Petey Piranha;Koopalings
+g Mario;Luigi;Peach;Yoshi;Wario;Toad;Koopa
+s Dire Dire Docks;Gusty Garden Galaxy;Gusty Garden;Bob-omb Battlefield;Bob Omb Battlefield;Slider Mario 64;Koopa's Road;Koopas Road;Ultimate Koopa;File Select Mario;Jump Up Super Star;Break Free Lead the Way;Coconut Mall;Rainbow Road;Moo Moo Meadows;Maple Treeway;Wario's Gold Mine;Dolphin Shoals;Mount Wario;Delfino Plaza;Steam Gardens;New Donk City;Honeylune Ridge;Comet Observatory;Good Egg Galaxy;Buoy Base Galaxy;Wind Garden;Overworld Mario;Underground Theme Mario;Mario Theme;Super Mario Theme;Ground Theme;Bonetail;Champion of Destruction;Final Battle Bowser;In the Final;The Grand Finale;Beware the Forest's Mushrooms;Fight Against Smithy;Fight Against Culex;Athletic Theme;Athletic Yoshi;Flower Garden Yoshi;Piranha Plant's Lullaby;Peaches;Peaches Jack Black;Inside the Castle Walls;Bowser's Theme;Bowsers Theme;Staff Roll Mario;Fated Battle;Snowman's Land;Big House;Cake Party
+a Koji Kondo;Mahito Yokota;Yoko Shimomura Mario;Grant Kirkhope Mario
+@The Legend of Zelda|game
+n Zelda;Legend of Zelda;The Legend of Zelda;Ocarina of Time;Majora's Mask;Majoras Mask;Wind Waker;Twilight Princess;Skyward Sword;Breath of the Wild;Tears of the Kingdom;Link's Awakening;Links Awakening;A Link to the Past;A Link Between Worlds;Minish Cap;Spirit Tracks;Phantom Hourglass;Hyrule Warriors;Echoes of Wisdom;BOTW;TOTK;Zelda OOT;ゼルダの伝説
+c Ganondorf;Princess Zelda;Skull Kid;Zant;Midna;Ghirahim;Impa;Epona;Saria;Navi Zelda;Tetra Zelda;King Dedede Zelda;Mipha;Daruk;Revali;Urbosa;Sidon;Demise Zelda;Malon;Kass;Vaati;Groose;Fierce Deity;Calamity Ganon;Tingle;Majora
+g Ganon;Link;Midna;Zelda;Epona;Mipha;Revali
+s Zelda's Lullaby;Zeldas Lullaby;Song of Storms;Saria's Song;Sarias Song;Gerudo Valley;Lost Woods;Hyrule Field;Epona's Song;Eponas Song;Ballad of the Goddess;Dragon Roost Island;Song of Healing;Oath to Order;Clock Town;Astral Observatory;Stone Tower Temple;Stone Tower;Temple of Time;Kakariko Village;Fairy Fountain;Great Fairy Fountain;Windmill Hut;Song of Time;Sun's Song;Serenade of Water;Bolero of Fire;Minuet of Forest;Requiem of Spirit;Nocturne of Shadow;Prelude of Light;Ballad of the Wind Fish;Tal Tal Heights;Dark World Zelda;Hyrule Castle;Midna's Lament;Midnas Lament;Molgera;Outset Island;Kass's Theme;Tarrey Town;Rito Village;Lost in the Woods Zelda;Final Hours;Deku Palace;Colgera Battle;Fi's Theme;Fis Farewell;Lon Lon Ranch;Sacred Grove Zelda;Fierce Deity Theme;Ganondorf Battle
+a Koji Kondo;Manaka Kataoka
+@Pokémon|game
+n Pokemon;Pokémon;Pocket Monsters;Pokemon Red;Pokemon Blue;Pokemon Emerald;Pokemon Diamond;Pokemon Platinum;Pokemon Black;Pokemon White;Pokemon Sun;Pokemon Moon;Pokemon Sword;Pokemon Shield;Pokemon Scarlet;Pokemon Violet;Pokemon Legends Arceus;Pokemon Mystery Dungeon;Pokemon Heartgold;Mystery Dungeon Explorers of Sky;PMD Explorers;ポケモン;ポケットモンスター
+c Champion Cynthia;Team Rocket;Team Galactic;Team Plasma;Team Skull;Team Magma;Team Aqua;Gym Leader;Elite Four;Champion Steven;Professor Oak;Ghetsis;Cyrus Galactic;Lusamine;Guzma;Ash Ketchum;Champion Iris;Nemona;Champion Leon;Missingno;Galactic Boss Cyrus
+g Cynthia;Red;Lance;Steven;Volo;Marnie;N;Iono;Penny;Arven
+s Lavender Town;Lavendertown;Littleroot Town;Pallet Town;Cynthia's Theme;Cynthias Theme;Battle Champion Cynthia;Approaching Champion Cynthia;Battle Trainer Pokemon;Battle Wild Pokemon;Vs Red;Vs Zinnia;Zinnia's Theme;Route 1;Route 101;Route 113;Route 119;Route 201;Route 209;Route 216;Route 10 Pokemon;Eterna Forest;Eterna City;Driftveil City;Nimbasa City;Accumula Town;Undella Town;Lacunosa Town;Slateport City;Verdanturf Town;Ecruteak City;National Park Pokemon;Goldenrod City;New Bark Town;Azalea Town;Cinnabar Island;Celadon City;Vermilion City;Viridian Forest;Sunyshore City;Jubilife City;Hearthome City;Twinleaf Town;Lake Pokemon;Spear Pillar;Dialga Palkia Battle;Battle Dialga Palkia;Battle Giratina;Battle Arceus;Battle Rival Pokemon;Battle Gym Leader;Battle Elite Four;Battle Zekrom Reshiram;Battle Kyurem;Battle Rayquaza;Battle Regi;Gotta Catch Em All;Pokemon Theme;Pokemon Center;Dearly Beloved Pokemon;Temporal Tower;Primal Dialga;Dialga's Fight to the Finish;Don't Ever Forget;Dont Ever Forget;Through the Sea of Time;Apple Woods;Sky Tower;Time Gear;Treasure Town;Surf Pokemon;Zinnia Battle;Battle Lusamine;Battle Guzma;Battle Volo;Battle Bede;Marnie's Theme;Team Skull Battle;Mt Pyre;Ever Grande City;Abandoned Ship;Dewford Town;Fortree City;Area Zero;Glitchy City;Wallace Battle;Tetsu Kabu
+a Junichi Masuda;Go Ichinose;Shota Kageyama;Hitomi Sato;Minako Adachi
+@Sonic the Hedgehog|game
+n Sonic the Hedgehog;Sonic Adventure;Sonic Adventure 2;Sonic Heroes;Sonic Unleashed;Sonic Colors;Sonic Generations;Sonic Forces;Sonic Frontiers;Sonic Mania;Sonic CD;Sonic Riders;Sonic Rush;Sonic Exe;Sonic.exe;Sonic 06;Shadow the Hedgehog;Shadow Generations;Sonic X;SA2;SA2B;Sonic 3;Sonic 2;ソニック
+c Doctor Eggman;Dr Eggman;Metal Sonic;Shadow the Hedgehog;Silver the Hedgehog;Amy Rose;Knuckles the Echidna;Miles Prower;Tails Doll;Rouge the Bat;Blaze the Cat;Super Sonic;Chaos Zero;Infinite Sonic;Big the Cat;Cream the Rabbit;Espio;Vector the Crocodile;Maria Robotnik;Black Doom
+g Sonic;Tails;Knuckles;Eggman;Shadow;Silver;Blaze;Sage
+s Live and Learn;Escape from the City;City Escape;Open Your Heart;Green Hill Zone;Green Hill;Chemical Plant Zone;Chemical Plant;Ice Cap Zone;Icecap Zone;Marble Zone;Casino Night Zone;Emerald Hill Zone;Aquatic Ruin;Mystic Cave Zone;Metropolis Zone;Stardust Speedway;Studiopolis Zone;Press Garden;Angel Island Zone;Hydrocity Zone;Sonic Boom;You Can Do Anything;His World;Dreams of an Absolution;Solaris;Endless Possibility;Endless Possibilities;Reach for the Stars;Undefeatable;Break Through It All;Find Your Flame;I'm Here Sonic;Im Here Sonic;Vandalize;Fist Bump;Infinite Theme;Infinite Sonic Forces;What I'm Made Of;What Im Made Of;Sonic Heroes Theme;I Am All of Me;Never Turn Back Sonic;Knight of the Wind;Seven Rings in Hand;Unknown from ME;Throw It All Away;Fly in the Freedom;Supporting Me;Believe in Myself;It Doesn't Matter;My Sweet Passion;Dive Into the Mellow;Pumpkin Hill;Aquatic Mine;Meteor Herd;Radical Highway;Final Rush;Final Chase;Rail Canyon;Rooftop Run;Planet Wisp;Aquarium Park;Asteroid Coaster;Speed Highway;Emerald Coast;Lights Camera Action;Big Arms;Final Boss Sonic 3;Gangster's Paradise Sonic;Too Slow;Triple Trouble;You Can't Run;You Cant Run;Crush 40
+a Crush 40;Jun Senoue;Tee Lopes;Masato Nakamura;Tomoya Ohtani;Johnny Gioeli
+@Friday Night Funkin'|game
+n Friday Night Funkin;Friday Night Funkin';FNF;Vs Whitty;Vs Tricky;Vs Hex;Mid-Fight Masses;Mid Fight Masses;Vs Impostor;Vs Sonic.exe;Doki Doki Takeover;Hotline 024;Indie Cross;Vs Bob;Vs Garcello;Smoke Em Out Struggle;Week 7;B-Side;Vs Dave and Bambi;Dave and Bambi;Funkin
+c Boyfriend FNF;Girlfriend FNF;Daddy Dearest;Mommy Mearest;Tankman;Whitty;Hex FNF;Garcello;Sarvente;Ruv;Selever;Agoti;Tabi;Zardy;Bambi FNF;Tricky the Clown;Monika FNF;Skid and Pump;Pico FNF;Senpai FNF;Cassette Girl;Carol FNF;Sunday FNF;Matt Wii FNF;Shaggy FNF;Kapi;Hank FNF
+g Whitty;Pico;Senpai;Tricky;Garcello;Bambi
+s Bopeebo;Fresh FNF;Dadbattle;Dad Battle;Spookeez;South FNF;Pico FNF;Philly Nice;Blammed;Satin Panties;Milf FNF;M.I.L.F;Cocoa FNF;Eggnog FNF;Winter Horrorland;Senpai;Roses FNF;Thorns FNF;Ugh FNF;Guns FNF;Stress FNF;Lo-Fight;Overhead FNF;Ballistic;Improbable Outset;Madness FNF;Hellclown;Expurgation;Zavodila;Gospel FNF;Worship FNF;Parish;Release FNF;Headache FNF;Nerves FNF;Fading FNF;Foolhardy;Bushwhack;Screenplay;Parasite FNF;AGOTI;A.G.O.T.I;Guns;My Battle;Last Chance FNF;Genocide FNF;Triple Trouble FNF;Phantasm FNF;Chaos FNF;Endless FNF;Sussus Moogus;Sabotage FNF;Meltdown FNF;Defeat FNF;Double Kill FNF;Ejected FNF;Danger FNF;Cheating FNF;Unfairness;Splitathon;Supernovae;Glitch FNF;Darnell;Lit Up;2Hot;Blazin;High Erect;Accelerant;Monochrome FNF;Isotope FNF;Knockout FNF;Sansational;Burning in Hell;Final Escape
+a KawaiSprite;Kawai Sprite;Saruky;MarStarBro
+@Five Nights at Freddy's|game
+n Five Nights at Freddys;Five Nights at Freddy's;FNAF;FNAF 2;FNAF 3;FNAF 4;Security Breach;Sister Location;Pizzeria Simulator;FNaF Movie
+c Freddy Fazbear;Springtrap;William Afton;Michael Afton;Foxy the Pirate;Chica the Chicken;Bonnie the Bunny;Circus Baby;Ballora;Funtime Freddy;Glitchtrap;Vanny;Golden Freddy;Puppet FNAF;Nightmare Fredbear;Ennard;Mangle;Toy Chica;Glamrock Freddy;Sundrop;Moondrop;Purple Guy;Crying Child
+g Freddy;Foxy;Afton;Springtrap;Balloon Boy
+s Five Nights at Freddy's Song;Its Been So Long;It's Been So Long;Die in a Fire;I Got No Time;Join Us for a Bite;Afton Family;Left Behind FNAF;Nightmare FNAF;Break My Mind;Follow Me FNAF;Survive the Night;No More FNAF;I Can't Fix You;I Cant Fix You;Like It or Not;The Bonnie Song;The Foxy Song;Stay Calm;Salvaged Rage;Just an Attraction;Bringing Us Home;Total Insecurity;This Comes from Inside;Crumbling Dreams;Ballora's Music Box;Below the Surface;Turn Back FNAF;Lonely Freddy;Noticed FNAF;Another Five Nights;Our Little Horror Story;Mangled;Hide and Seek FNAF;Drawn to the Bitter;Showtime FNAF
+a Griffinilla;Leon Riskin;Scott Cawthon
+@The Living Tombstone|artist
+n The Living Tombstone;Living Tombstone;TLT
+s My Ordinary Life;Discord TLT;Discord Remix;Spooky Scary Skeletons Remix;Basics in Behavior;Cut the Cord;Chop Suey TLT;Animal Living Tombstone;Zero_One;Alastor's Game;Alastors Game;Goodbye to a World TLT;Hit the Snooze;Sunburn TLT;Drunk TLT;Long Time Friends
+@Hazbin Hotel|anime
+n Hazbin Hotel;Hazbin;Helluva Boss;Hellaverse
+c Charlie Morningstar;Vaggie;Alastor Radio Demon;Angel Dust;Husk Hazbin;Niffty;Sir Pentious;Lucifer Morningstar;Vox Hazbin;Blitzo;Stolas;Moxxie;Loona;Octavia Helluva;Fizzarolli;Verosika Mayday;Emily Hazbin;Adam Hazbin;Lute Hazbin;Valentino Hazbin
+g Alastor;Charlie;Vox;Stolas;Husk;Blitzo;Lucifer
+s Poison Hazbin;Loser Baby;Losers Baby;Loser, Baby;Hell Is Forever;Hell's Greatest Dad;Hells Greatest Dad;Stayed Gone;Happy Day in Hell;Respectless;It Starts with Sorry;Whatever It Takes Hazbin;More Than Anything;You Didn't Know;You Didnt Know;Out for Love;Ready for This Hazbin;Finale Hazbin;Welcome to Heaven;Inside of Every Demon Is a Rainbow;Addict Hazbin;Insane Hazbin;Stolas Sings;You Will Be Okay;House of Asmodeus;2 Minutes Notice;Oh Millie;Just Look My Way;All 2 U;Gravity Hazbin;Vox Populi;Hear My Hope;Bad with Us;Losin Streak;Love in a Bottle;Clean It Up;Once We Get Up There;When I Think About the Future;Easy Hazbin;Brighter Hazbin;Vox Dei;Don't You Forget Hazbin;Hope for Hell
+a Sam Haft;Andrew Underberg;Black Gryph0n
+@The Amazing Digital Circus|anime
+n The Amazing Digital Circus;Amazing Digital Circus;Digital Circus;TADC
+c Pomni;Caine Digital Circus;Jax Digital Circus;Ragatha;Kinger;Gangle;Zooble;Kaufmo;Gummigoo;Bubble Digital Circus
+g Pomni;Jax;Caine
+s Your New Home;Digital Hallucination;Wacky World
+a Gooseworx
+@Murder Drones|anime
+n Murder Drones;Murder Drone
+c Uzi Doorman;Serial Designation N;Serial Designation V;Serial Designation J;Cyn Murder Drones;Tessa Murder Drones;Absolute Solver
+s Eternal Dream;Disassembly Required;Knife Dance;The Knife Dance;The Promening;Solver Murder Drones
+a AJ DiSpirito
+@Ghost and Pals and Vocaloid|music
+n Vocaloid;Hatsune Miku;Miku Hatsune;Project Sekai;Project Diva;Megurine Luka;Kagamine Rin;Kagamine Len;Kasane Teto;GUMI Vocaloid;KAITO Vocaloid;MEIKO Vocaloid;UTAU;Vflower;PJSK;Colorful Stage;Kagerou Project;ボーカロイド;初音ミク;重音テト
+g Miku;Teto;Gumi;Kaito;Luka;Rin;Len
+s Senbonzakura;Senbon Zakura;World is Mine;Rolling Girl;Matryoshka;Triple Baka;Levan Polkka;Ievan Polkka;Tell Your World;Melt Miku;The Disappearance of Hatsune Miku;Two-Faced Lovers;Unhappy Refrain;World's End Dancehall;Worlds End Dancehall;Luka Luka Night Fever;PoPiPo;Love is War;Romeo and Cinderella;Kokoro Vocaloid;Servant of Evil;Daughter of Evil;Meltdown Rin;Magnet Vocaloid;Karakuri Pierrot;Donut Hole;Lost One's Weeping;Lost Ones Weeping;Heat Haze Days;Kagerou Daze;Children Record;Otsukimi Recital;Outer Science;Lost Time Memory;Echo Crusher P;ECHO Gumi;Ghost Rule;Hibana;Alien Alien;Dune Hachi;Suna no Wakusei;Sand Planet;Rabbit Hole;Mesmerizer;The Vampire;Vampire DECO27;Kyu-kurarin;Kyukurarin;Bug Vocaloid;KING Kanaria;Goodbye Declaration;Phony;Villain Vocaloid;Jigsaw Puzzle Vocaloid;Tetoris;Machine Love;Override Teto;Overdose Teto;Liar Dancer;Igaku;Medicine Teto;Teto Territory;Monitoring;M@gical Cure Love Shot;Darling Dance;Cinderella DECO27;Bitter Choco Decoration;Bitter Choco;Brain Revolution Girl;Buriki no Dance;Roki;Hitorinbo Envy;Tokyo Teddy Bear;ODDS & ENDS;ODDS&ENDS;Deep Sea Girl;Rolling Girl wowaka;Ura-Omote Lovers;Just Be Friends;Double Lariat;Miku Miku ni Shite Ageru;Hibikase;Charles Balloon;Shoujo Rei;Tokio Funka;Appare Vocaloid;Romeo Cinderella;The Lost One's Weeping;PaIII.SENSATION;Copycat CIRCUSP;Big Brother CircusP;Housewife Radio;Human Machine Miku;Communications GHOST;Appetite of a People Pleaser;Honey I'm Home;Honey Im Home;The Distortionist;Rotten Girl Grotesque Romance;Candle Queen;Aura GHOST;Nostalogic;Dancing Samurai;Miraculous Vocaloid;Telecaster B-Boy;Non-breath Oblige;Six Trillion Years and Overnight Story;Rokuchounen to Ichiya Monogatari;Cendrillon Vocaloid;Intense Voice of Hatsune Miku;Hated by Life Itself;Inochi ni Kirawarete Iru;Marshall Maximizer;God-ish;Kamippoi na;Venom Kairiki Bear;Darling;Happy Halloween Junky;Drop Pop Candy;Hello Planet;Ten Thousand Stars;Lagtrain;Lag Train;Heat Abnormal;Idol Miku;Cat Food;Bless Your Breath;Aishite Aishite Aishite;Love Me Love Me Love Me;Miku Miku Beam;Brazil Miku
+a DECO*27;DECO27;Kikuo;wowaka;ryo supercell;Kurousa-P;Kurousa;Hachi;PinocchioP;Pinocchio-P;Kairiki Bear;Kanaria;Neru;Mitchie M;cosMo;GHOST and Pals;Ghost & Pals;Crusher-P;Crusher P;CircusP;JIN Kagerou;Giga-P;Reol;40mP;LamazeP;Doriko;mothy;Inabakumori;Orangestar;Balloon Vocaloid;Syudou;n-buna;Hiiragi Magnetite;Sasuke Haraguchi;Iyowa;Tsumiki;Hiiragi Kirai;Anamanaguchi Miku
+@Attack on Titan|anime
+n Attack on Titan;Shingeki no Kyojin;AoT;SNK Anime;進撃の巨人;Survey Corps
+c Eren Yeager;Eren Jaeger;Mikasa Ackerman;Levi Ackerman;Armin Arlert;Erwin Smith;Hange Zoe;Reiner Braun;Bertholdt Hoover;Annie Leonhart;Zeke Yeager;Historia Reiss;Ymir Fritz;Gabi Braun;Falco Grice;Jean Kirstein;Sasha Blouse;Colossal Titan;Armored Titan;Founding Titan;Captain Levi
+g Eren;Mikasa;Levi;Armin;Reiner;Erwin;Ymir;Zeke
+s Guren no Yumiya;Jiyuu no Tsubasa;Shinzou wo Sasageyo;Sasageyo;Red Swan;Shoukei to Shikabane no Michi;Boku no Sensou;My War;The Rumbling;Akuma no Ko;Under the Tree;Vogel im Kafig;Vogel im Käfig;YouSeeBIGGIRL;You See Big Girl;YouSeeBIGGIRL/T:T;Apple Seed;ətˈæk 0N tάɪtn;Attack on Titan Theme;Call Your Name;Reluctant Heroes;Barricades;Call of Silence;Utsukushiki Zankoku na Sekai;Great Escape Cinema Staff;Akatsuki no Requiem;Shogeki;Impact Yuko Ando;Name of Love Cinema Staff;To You 2000 Years From Now;2000 Years or 20000 Years From Now;Footsteps of Doom;Ashes on the Fire;Splinter Wolf;K2-;XL-TT;Counter Attack Mankind;The Reluctant Heroes;So ist es immer;Bauklotze;Eye-Water;T-KT;ThanksAT;Last Titan
+a Hiroyuki Sawano;Linked Horizon;SiM;Kohta Yamamoto;Shinsei Kamattechan
+@Naruto|anime
+n Naruto;Naruto Shippuden;Naruto Shippuuden;Boruto;Shinobi Naruto;ナルト;疾風伝
+c Naruto Uzumaki;Sasuke Uchiha;Sakura Haruno;Kakashi Hatake;Itachi Uchiha;Madara Uchiha;Obito Uchiha;Gaara;Rock Lee;Hinata Hyuga;Neji Hyuga;Jiraiya;Tsunade;Orochimaru;Minato Namikaze;Might Guy;Killer Bee;Shikamaru Nara;Kisame;Deidara;Akatsuki Naruto;Hashirama Senju;Tobirama;Kaguya Otsutsuki;Zabuza;Kurama Naruto
+g Itachi;Madara;Kakashi;Sasuke;Obito;Pain;Jiraiya;Minato;Hinata;Nagato
+s Blue Bird;Silhouette;Sign FLOW;Haruka Kanata;GO!!!;Go Fighting Dreamers;Fighting Dreamers;Hero's Come Back;Heros Come Back;Sadness and Sorrow;Grief and Sorrow;Raising Fighting Spirit;The Raising Fighting Spirit;Strong and Strike;Naruto Main Theme;Girei;Girei Pain's Theme;Pain's Theme;Pains Theme;Departure to the Front Lines;Sasuke's Theme;Itachi's Theme;Itachis Theme;Senya;Madara Uchiha Theme;Hyouhaku;Samidare;Man of the World;Loneliness Naruto;Wind Akeboshi;Shippuden Naruto;Closer Inoue Joe;Lovers 7!!;Hotaru no Hikari;Toumei Datta Sekai;Diver NICO;Moshimo;Newsong;Guren DOES;Kaze Yamazaru;LINE Sukima Switch;Blood Circulator;Empty Heart;Utakata Hanabi;Nagareboshi Shooting Star;Alone Naruto;Kokuten;My Name Naruto;Hokage's Funeral;Fukai Mori
+a Toshio Masuda;Yasuharu Takanashi;Ikimono-gakari;Ikimonogakari;KANA-BOON
+@Demon Slayer|anime
+n Demon Slayer;Kimetsu no Yaiba;Mugen Train;Infinity Castle Demon Slayer;KnY;鬼滅の刃;Hashira
+c Tanjiro Kamado;Nezuko Kamado;Zenitsu Agatsuma;Inosuke Hashibira;Kyojuro Rengoku;Giyu Tomioka;Shinobu Kocho;Muzan Kibutsuji;Tengen Uzui;Mitsuri Kanroji;Muichiro Tokito;Obanai Iguro;Sanemi Shinazugawa;Gyomei Himejima;Yoriichi Tsugikuni;Kokushibo;Akaza;Doma Demon Slayer;Daki;Gyutaro;Kanao Tsuyuri
+g Tanjiro;Nezuko;Zenitsu;Rengoku;Inosuke;Muzan;Akaza;Yoriichi;Uzui
+s Gurenge;Homura;Akeboshi LiSA;Shirogane LiSA;Zankyou Sanka;Zankyosanka;Asa ga Kuru;Kizuna no Kiseki;Koi Kogare;Mugen Hashira;Tokoshie;From the Edge;Kamado Tanjiro no Uta;Tanjiro no Uta;Rengoku's Theme;A World Where the Sun Never Rises;Shine in the Cruel Night
+a Go Shiina;FictionJunction;LiSA;Aimer;MAN WITH A MISSION;milet;Yuki Kajiura
+@One Piece|anime
+n One Piece;One Piece Film Red;Straw Hat Pirates;Strawhats;ワンピース
+c Monkey D Luffy;Roronoa Zoro;Vinsmoke Sanji;Tony Tony Chopper;Nico Robin;Portgas D Ace;Trafalgar Law;Gol D Roger;Donquixote Doflamingo;Charlotte Katakuri;Dracule Mihawk;Red-Haired Shanks;Marshall D Teach;Crocodile One Piece;Joy Boy;Uta One Piece;Brook One Piece;Boa Hancock;Whitebeard;Blackbeard One Piece;Sir Crocodile
+g Luffy;Zoro;Sanji;Shanks;Kaido;Doflamingo;Uta;Chopper;Usopp;Nami;Law;Katakuri
+s We Are!;We Are One Piece;Overtaken;The Very Very Very Strongest;Very Very Strongest;Binks' Sake;Binks Sake;Binks no Sake;Bink's Sake;Drums of Liberation;Kokoro no Chizu;Hikari E;Believe Folder5;Hope Namie Amuro;Over the Top One Piece;Dreamin On;Paint One Piece;Wake Up AAA;Hard Knock Days;Share the World;Memories One Piece;Mother Sea;Gold and Oden;Karakuri Defeat;New Genesis;Shinjidai;Tot Musica;I'm Invincible Uta;Backlight Uta;Fleeting Lullaby;The World's Continuation;Where the Wind Blows;Saiaku;Assu!;The Peak;Angels and Demons One Piece;To the Grand Line;Uunan and the Stone Storage Room;Luffy Moukou;Difficult One Piece;Desperate One Piece;Bon Voyage;Crazy Rainbow;We Go!;UUUUUS!
+a Kohei Tanaka;Shiro Hamaguchi;Hiroshi Kitadani;Ado Uta
+@Dragon Ball|anime
+n Dragon Ball;Dragonball;Dragon Ball Z;DBZ;Dragon Ball Super;Dragon Ball GT;DBGT;DBZ Abridged;Budokai Tenkaichi;Dragon Ball Daima;Sparking Zero;Dokkan Battle;ドラゴンボール
+c Son Goku;Son Gohan;Majin Buu;Kid Buu;Frieza;Freeza;Vegito;Gogeta;Super Saiyan;Ultra Instinct;Super Saiyan 3;Mr Satan;Android 17;Android 18;Android 16;Jiren;Goku Black;Zamasu;Beerus;Broly;Bardock;Master Roshi;Perfect Cell;Trunks Dragon Ball;Ginyu Force
+g Goku;Vegeta;Gohan;Piccolo;Trunks;Cell;Buu;Krillin;Bulma
+s Cha-La Head-Cha-La;Chala Head Chala;Cha La Head Cha La;We Gotta Power;Dan Dan Kokoro Hikareteku;Dan Dan;Clash of Gods;Ultimate Battle Ka Ka Ka Kachi Daze;Kakakakachi Daze;Chozetsu Dynamic;Limit Break X Survivor;Ultra Instinct Theme;Super Saiyan 3 Theme;SSJ3 Theme;Gohan Angers;Unmei no Hi;Spirit vs Spirit;Day of Fate;Makafushigi Adventure;Mystical Adventure;Vegeta's Theme;Trunks Theme;Bardock Theme;Solid State Scouter;Broly's Theme;Blizzard Miura;Perfect Cell Theme;Hikari no Willpower;Hikari no Will Power;Mezase Tenkaichi;Tenkaichi Budokai Theme;Galaxy Heroes;Super Survivor;Romantic Ageruyo;Bokutachi wa Tenshi Datta;Rock the Dragon;Goku's Spirit Bomb;SSJ2 Gohan
+a Shunsuke Kikuchi;Bruce Faulconer;Hironobu Kageyama;Norihito Sumitomo;FIELD OF VIEW
+@Jujutsu Kaisen|anime
+n Jujutsu Kaisen;JJK;Jujutsu Kaisen 0;Shibuya Incident;Shibuya Arc;Culling Game;呪術廻戦
+c Yuji Itadori;Satoru Gojo;Megumi Fushiguro;Nobara Kugisaki;Ryomen Sukuna;Toji Fushiguro;Suguru Geto;Yuta Okkotsu;Maki Zenin;Kento Nanami;Aoi Todo;Mahito Jujutsu;Jogo Jujutsu;Choso;Kenjaku;Mahoraga;Hakari;Kinji Hakari;Rika Orimoto;Naoya Zenin
+g Gojo;Sukuna;Itadori;Megumi;Toji;Yuta;Nanami;Todo;Geto;Mahito;Choso;Maki
+s Kaikai Kitan;Vivid Vice;Lost in Paradise;give it back Cö shu Nie;Specialz;Ao no Sumika;Where Our Blue Is;Akari Soushi Sakiyama;more than words;Ichizu;Sakayume;Self-Embodiment of Perfection;Ryomen Sukuna Theme;Malevolent Shrine;Your Battle Is My Battle;Takagi Tokitoo;Occult Phenomenon Research Club;Tuca Donka;The Honored One;Admiration Jujutsu;AIZO;Tojis Theme;Toji Theme
+a Yoshimasa Terui;Hiroaki Tsutsumi;Alisa Okehazama;King Gnu;Eve;Who-ya Extended;ALI
+@Chainsaw Man|anime
+n Chainsaw Man;Chainsawman;CSM;Reze Arc;チェンソーマン
+c Denji;Makima;Aki Hayakawa;Pochita;Himeno;Reze;Kobeni;Kishibe Chainsaw Man;Katana Man;Angel Devil;Gun Devil;Asa Mitaka;Yoru Chainsaw Man
+g Denji;Makima;Power;Aki;Reze;Kobeni;Pochita
+s KICK BACK;Kickback;CHAINSAW BLOOD;Chu Tayousei;Chu, Tayousei;Zanki;Hawatari Nioku Centi;Hawatari 2-Oku Centi;Jikan;In the Back Room;DOGLAND;Violence Queen Bee;Deep Down Aimer;Fight Song Eve;First Death;Edge of Chainsaw;Sweet Dreams Chainsaw;IRIS OUT;Jane Doe;Jane Doe Kenshi;Pochita Theme
+a Kensuke Ushio;Kenshi Yonezu;Vaundy;ano;TK from Ling tosite sigure;Zutomayo;Maximum the Hormone
+@My Hero Academia|anime
+n My Hero Academia;Boku no Hero Academia;MHA;BNHA;僕のヒーローアカデミア;Vigilantes MHA
+c Izuku Midoriya;Katsuki Bakugo;Shoto Todoroki;Ochaco Uraraka;All Might;Tomura Shigaraki;Himiko Toga;Dabi;Eraserhead;Shota Aizawa;Tenya Iida;Eijiro Kirishima;Momo Yaoyorozu;All For One;Endeavor;Mirio Togata;Deku;Overhaul MHA
+g Deku;Bakugo;Todoroki;Shigaraki;Toga;Uraraka
+s You Say Run;Jet Set Run;The Day Porno Graffitti;Peace Sign;Odd Future;Make My Story;Polaris Blue Encounter;Star Marker;No.1 DISH;Merry-Go-Round;Hitamuki;Bokurano;Heroes Brian the Sun;Dakara Hitori Janai;Update Miwa;Hero Too;Might U;My Hero Academia Theme;I Am Here;United States of Smash;Footprint;Hero A;Tagatame;THE REVO;Curtain Call Yuuri;Plus Ultra
+a Yuki Hayashi;Porno Graffitti;UVERworld
+@Death Note|anime
+n Death Note;デスノート
+c Light Yagami;Misa Amane;Ryuk;Shinigami Ryuk;Mello Death Note;Near Death Note;Soichiro Yagami;Rem Death Note
+g Light;Ryuk;Misa;L;Kira;Near;Mello
+s L's Theme;Ls Theme;L no Theme;The World Nightmare;Alumina;What's Up People;Whats Up People;Zetsubou Billy;Light's Theme;Lights Theme;Low of Solipsism;Kyrie Death Note;Domine Kira;Light Lights Up Light;Misa no Uta;Kuroi Hisoyaka;L's Theme B;Death Note Theme;Solitude Death Note;Dirge Death Note;Near's Theme;Mello's Theme;Trifling Stuff;Boredom Death Note;Immanence;Requiem Death Note;Playing God
+a Yoshihisa Hirano;Hideki Taniuchi;Nightmare Band
+@Neon Genesis Evangelion|anime
+n Evangelion;Neon Genesis Evangelion;NGE;Rebuild of Evangelion;Eva Unit 01;エヴァンゲリオン;新世紀エヴァンゲリオン;Shin Evangelion
+c Shinji Ikari;Rei Ayanami;Asuka Langley;Asuka Langley Soryu;Misato Katsuragi;Gendo Ikari;Kaworu Nagisa;Ritsuko Akagi;Toji Suzuhara
+g Shinji;Asuka;Rei;Misato;Kaworu;Gendo
+s Cruel Angel's Thesis;Cruel Angels Thesis;A Cruel Angel's Thesis;A Cruel Angels Thesis;Zankoku na Tenshi no Thesis;Zankoku na Tenshi no Teeze;残酷な天使のテーゼ;Fly Me to the Moon Evangelion;Komm Susser Tod;Komm, süsser Tod;Komm Suesser Tod;Rei I;Rei II;Decisive Battle;Angel Attack;The Beast II;Thanatos;Thanatos If I Can't Be Yours;Tamashii no Refrain;Soul's Refrain;Asuka Strikes;Both of You Dance Like You Want to Win;Misato Evangelion;Beautiful World;One Last Kiss;Sakura Nagashi;Next Episode Evangelion;Hedgehog's Dilemma;Do You Love Me Evangelion;Jesus Bleibet Meine Freude Evangelion;The Final Decision We Must Take;Gods Message;Theme of Tabris;Yashima Sakusen;Magma Diver;Borderline Case
+a Shiro Sagisu;Yoko Takahashi;Hikaru Utada;Megumi Hayashibara
+@Studio Ghibli|anime
+n Studio Ghibli;Ghibli;Spirited Away;My Neighbor Totoro;Tonari no Totoro;Howl's Moving Castle;Howls Moving Castle;Princess Mononoke;Mononoke Hime;Kiki's Delivery Service;Kikis Delivery Service;Castle in the Sky;Laputa;Ponyo;Whisper of the Heart;Nausicaa;Porco Rosso;Grave of the Fireflies;The Wind Rises;The Boy and the Heron;Arrietty;From Up on Poppy Hill;Howl no Ugoku Shiro;Sen to Chihiro;ジブリ;千と千尋の神隠し
+c Totoro;Chihiro Ogino;Haku Ghibli;No Face;Kaonashi;Howl Pendragon;Sophie Hatter;Calcifer;San Mononoke;Ashitaka;Kiki;Jiji;Yubaba
+g Chihiro;Howl;Haku;Totoro;Ashitaka;Kiki
+s Merry-Go-Round of Life;Merry Go Round of Life;One Summer's Day;One Summers Day;Summer Joe Hisaishi;The Name of Life;Inochi no Namae;Reprise Spirited Away;Always with Me;Itsumo Nando Demo;Path of the Wind;The Path of the Wind;Cat Bus;Catbus;A Town with an Ocean View;Carrying You;Kimi wo Nosete;The Dragon Boy;The Sixth Station;Sixth Station;Ask Me Why;Theme of Laputa;Legend of Ashitaka;The Legend of Ashitaka;Ashitaka and San;Country Road Ghibli;Teru no Uta;Therru's Song;The Promise of the World;Promise of the World;Sekai no Yakusoku;The Flower Garden Howl;Bygone Days;Deep Sea Pastures;Arrietty's Song;Sayonara no Natsu;Howl's Theme;Innocent Laputa;Day of the River;Procession of the Spirits;The Boy Who Swallowed a Star;Rouge no Dengon
+a Joe Hisaishi;Yumi Kimura;Azumi Inoue;Cecile Corbel
+@Your Name and Makoto Shinkai|anime
+n Kimi no Na wa;Your Name;Weathering with You;Tenki no Ko;Suzume;Suzume no Tojimari;Garden of Words;5 Centimeters per Second;Byousoku 5 Centimeter;君の名は;天気の子;すずめの戸締まり;Makoto Shinkai
+c Taki Tachibana;Mitsuha Miyamizu;Hodaka Morishima;Hina Amano;Suzume Iwato
+g Mitsuha;Taki;Suzume
+s Zenzenzense;Zen Zen Zense;Sparkle RADWIMPS;Sparkle Your Name;Nandemonaiya;Yumetourou;Dream Lantern;Date Your Name;Kataware Doki;Mitsuha's Theme;Mitsuhas Theme;Grand Escape;Is There Still Anything That Love Can Do;Ai ni Dekiru Koto wa Mada Aru Kai;We'll Be Alright;Voice of Wind;Kanata Haluka;One More Time One More Chance;Rain Motohiro Hata;Autumn Festival Your Name;Theme of Mitsuha
+a RADWIMPS;Tenmon;Toaka
+@Fullmetal Alchemist|anime
+n Fullmetal Alchemist;Hagane no Renkinjutsushi;FMA;FMAB;Fullmetal Alchemist Brotherhood;鋼の錬金術師
+c Edward Elric;Alphonse Elric;Roy Mustang;Riza Hawkeye;Winry Rockbell;Maes Hughes;King Bradley;Van Hohenheim;Ling Yao;Scar FMA
+g Edward;Alphonse;Mustang;Greed;Envy;Hohenheim;Winry
+s Again YUI;Hologram NICO;Golden Time Lover;Period Chemistry;Rain SID;Uso SID;Let It Out;Tsunaida Te ni Kiss wo;Shunkan Sentimental;Ray of Light Nakagawa;Bratja;Brothers FMA;Melissa Porno Graffitti;Ready Steady Go;Rewrite;Undo Cool Joke;Kesenai Tsumi;Trisha's Lullaby;Lapis Philosophorum;Lullaby of Resembool;Main Theme by the Moscow International Symphonic Orchestra;Lost Heaven
+a Akira Senju;Michiru Oshima
+@Tokyo Ghoul|anime
+n Tokyo Ghoul;Tokyo Kushu;Tokyo Ghoul:re;東京喰種
+c Ken Kaneki;Kaneki Ken;Touka Kirishima;Rize Kamishiro;Juuzou Suzuya;Shuu Tsukiyama;Haise Sasaki;Kishou Arima
+g Kaneki;Touka;Juuzou;Arima
+s Unravel;Unravel Tokyo Ghoul;Katharsis;Asphyxia;Kisetsu wa Tsugitsugi Shindeiku;Glassy Sky;Munou;Incompetence;The Saints;Schmetterling;Remembering;Wanderers;Auferstehung;On My Own Tokyo Ghoul;Licht und Schatten;Symphonie Tokyo Ghoul;Seijatachi;Rakuen no Kimi;HALF ziyoou-vachi;White Silence;Aus
+a Yutaka Yamada;TK
+@Hunter x Hunter|anime
+n Hunter x Hunter;HxH;Hunter × Hunter;Phantom Troupe;Chimera Ant;ハンター×ハンター
+c Gon Freecss;Killua Zoldyck;Hisoka Morow;Kurapika;Leorio;Chrollo Lucilfer;Meruem;Netero;Illumi Zoldyck;Neferpitou;Komugi;Alluka
+g Gon;Killua;Hisoka;Kurapika;Chrollo;Meruem;Pitou;Netero
+s Departure!;Departure Masatoshi Ono;Hyori Ittai;Just Awake;Hunting for Your Dream;REASON Yuzu;Nagareboshi Kirari;Ohayou Hunter;Kingdom of Predators;Understanding HxH;Zoldyck Family Theme;Hyskoa's Tango;Hisoka's Theme;Hegemony of the Food Chain;The Kingdom Restored;Emperor Time;Requiem Aranea;Elegy of the Dynast;Riot HxH;In the Palace Lamentoso
+a Yoshihisa Hirano;Galneryus;Masatoshi Ono;Fear and Loathing in Las Vegas
+@Bleach|anime
+n Bleach Anime;Bleach TYBW;Thousand-Year Blood War;Thousand Year Blood War;TYBW;Soul Society;Bankai;Espada
+w Bleach
+c Ichigo Kurosaki;Rukia Kuchiki;Byakuya Kuchiki;Sosuke Aizen;Kisuke Urahara;Renji Abarai;Orihime Inoue;Uryu Ishida;Zaraki Kenpachi;Kenpachi Zaraki;Toshiro Hitsugaya;Ulquiorra Cifer;Grimmjow Jaegerjaquez;Yamamoto Genryusai;Yhwach;Gin Ichimaru;Shunsui Kyoraku;Yoruichi Shihoin
+g Ichigo;Aizen;Rukia;Ulquiorra;Byakuya;Kenpachi;Urahara;Hitsugaya;Yhwach
+s Number One Bleach;Number One Hazel Fernandes;Treachery;Never Meant to Belong;Asterisk;*~Asterisk~;D-tecnoLife;Ichirin no Hana;Rolling Star;Alones;After Dark Bleach;Chu-Bura;Velonica;Shoujo S;Anima Rossa;Change Bleach;Ranbu no Melody;BLUE Bleach;Harukaze SCANDAL;Fade to Black Bleach;Nothing Can Be Explained;On the Precipice of Defeat;Soundscape to Ardor;Invasion Bleach;Fight to the Death;SCAR Kitani;STARS w.o.d;Rapport Tatsuya;Saihate;Clavar la Espada;Will of the Heart;Here to Stay Bleach;La Distancia Para Un Duelo;Stand Up Be Strong;Cometh the Hour;Torn Apart Bleach;Life is Like a Boat
+a Shiro Sagisu;Tatsuya Kitani;Orange Range;Aqua Timez
+@Spy x Family|anime
+n Spy x Family;Spy Family;SPY×FAMILY
+c Loid Forger;Anya Forger;Yor Forger;Bond Forger;Agent Twilight;Thorn Princess;Damian Desmond
+g Anya;Loid;Yor
+s Mixed Nuts;Comedy Gen Hoshino;Souvenir BUMP;Shikisai Yama;Kura Kura;Todome no Ichigeki;Strix;Waku Waku
+@Oshi no Ko|anime
+n Oshi no Ko;推しの子
+c Ai Hoshino;Aqua Hoshino;Ruby Hoshino;Kana Arima;Akane Kurokawa;MEMcho
+s Idol YOASOBI;Idol;Mephisto Queen Bee;Fatale GEMN;Burning Hitsuji Bungaku;Sign wa B;STAR T RAIN;Pop in 2;アイドル
+a YOASOBI;GEMN
+@Frieren|anime
+n Frieren;Sousou no Frieren;Frieren Beyond Journeys End;葬送のフリーレン
+c Himmel;Fern Frieren;Stark Frieren;Eisen Frieren;Heiter;Ubel;Flamme Frieren;Aura the Guillotine;Serie Frieren
+s Yuusha;The Brave YOASOBI;Sunny Yorushika;Haru Yorushika;Anytime Anywhere;Bliss milet;Zoltraak;Journey of a Lifetime;The End of One Journey;Time Flows Ever Onward;Goodbye for Now and a New Journey Ahead;Lulu Mrs GREEN APPLE
+a Evan Call
+@Haikyuu|anime
+n Haikyuu;Haikyu;Haikyuu!!;ハイキュー
+c Shoyo Hinata;Tobio Kageyama;Kei Tsukishima;Toru Oikawa;Kenma Kozume;Tetsuro Kuroo;Yu Nishinoya;Wakatoshi Ushijima;Karasuno;Kotaro Bokuto
+g Kageyama;Oikawa;Kenma;Kuroo;Nishinoya;Bokuto
+s Imagination SPYAIR;Ah Yeah!!;I'm a Believer SPYAIR;FLY HIGH!!;Hikari Are;PHOENIX Burnout;Toppako;Tenchi Gaeshi;LEO tacica;Orange SPYAIR;The Battle Concept;Above Haikyuu
+@Mob Psycho 100|anime
+n Mob Psycho 100;Mob Psycho;モブサイコ
+c Shigeo Kageyama;Arataka Reigen;Reigen;Dimple Mob;Teruki Hanazawa;Ritsu Kageyama
+s 99 MOB CHOIR;99.9;99 Mob Psycho;Refrain Boy;Memosepia;Exist Mob;Gray Sajou no Hana
+a MOB CHOIR;Kenji Kawai;sajou no hana
+@One Punch Man|anime
+n One Punch Man;One-Punch Man;Wanpanman;OPM;ワンパンマン
+c Saitama;Genos;Garou;Tatsumaki;Boros OPM;Speed-o'-Sound Sonic;Fubuki OPM;Bang OPM
+g Saitama;Genos;Garou
+s THE HERO!!;The Hero JAM Project;Seijaku no Apostle;Hoshi Yori Saki ni Mitsukete Ageru;Theme of ONE PUNCH MAN;Sad Theme One Punch Man;Battlefield One Punch Man;Uncrowned Greatest Hero
+a JAM Project;Makoto Miyazaki
+@Re:Zero|anime
+n Re:Zero;ReZero;Re Zero;Re:Zero kara Hajimeru Isekai Seikatsu;リゼロ
+c Subaru Natsuki;Emilia Re:Zero;Rem Re:Zero;Ram Re:Zero;Beatrice Re:Zero;Petelgeuse;Roswaal;Puck Re:Zero;Echidna Re:Zero;Betelgeuse Romanee Conti
+g Rem;Emilia;Subaru;Ram
+s Redo Konomi Suzuki;STYX HELIX;Paradisus-Paradoxum;Stay Alive Emilia;Stay Alive Rie Takahashi;Wishing Rem;Realize Konomi Suzuki;Long Shot Mayu Maeshima;Memento nonoc;Believe in You nonoc;Door Emilia;White White Snow;Theater D;Reweave;Call of the Witch
+a Kenichiro Suehiro;MYTH & ROID;Konomi Suzuki
+@Sword Art Online|anime
+n Sword Art Online;SAO;ソードアート・オンライン;Alicization
+c Kirito;Asuna Yuuki;Kirigaya Kazuto;Sinon;Eugeo;Alice Zuberg;Heathcliff SAO;Yuuki Konno;Leafa;Klein SAO
+g Kirito;Asuna;Sinon;Alice
+s Crossing Field;Swordland;Innocence Eir Aoi;Ignite Eir Aoi;Yume Sekai;Overfly;Startear;Shirushi;Mother's Rosario;Catch the Moment;Adamas;Resister ASCA;Gunland;A Tiny Love;Everlasting SAO;At Our Parting;Unlasting;I Will;Resolution Tomatsu;Longing Yuna;Courage Tomatsu
+a Yuki Kajiura;Eir Aoi;Haruka Tomatsu
+@Steins;Gate|anime
+n Steins;Gate;Steins Gate;SteinsGate;El Psy Kongroo;シュタインズ・ゲート
+c Rintaro Okabe;Okabe Rintarou;Kurisu Makise;Mayuri Shiina;Hououin Kyouma;Itaru Hashida;Suzuha Amane
+g Kurisu;Okabe;Mayuri
+s Hacking to the Gate;Gate of Steiner;Skyclad no Kansokusha;Skyclad Observer;Tokitsukasadoru Juuni no Meiyaku;Believe Me Steins;Christina I;Fatima Kanako Itou;Laboratory Steins;Suzuha Theme;Amadeus Steins
+a Takeshi Abo;Kanako Ito;Kanako Itou
+@Your Lie in April|anime
+n Your Lie in April;Shigatsu wa Kimi no Uso;四月は君の嘘
+c Kousei Arima;Kaori Miyazono
+s Hikaru Nara;Kirameki wacci;Orange 7!!;Nanairo Symphony;Watashi no Uso;My Lie Your Lie in April;My Truth Rondo Capriccioso;Again Your Lie in April;Friend A;Yuujin A-kun wo Watashi no Bansousha ni Ninmei Shimasu;Otouto Mitai na Sonzai
+@Made in Abyss|anime
+n Made in Abyss;メイドインアビス
+c Riko Abyss;Reg Abyss;Nanachi;Bondrewd;Ozen;Prushka;Lyza;Faputa;Mitty
+s Hanezeve Caradhina;Deep in Abyss;Underground River;The Rumble of Scientific Triumph;Tomorrow Made in Abyss;Forever Lost;Transcendence Made in Abyss;Tabi no Hidarite Saihate no Migite;Old Stories Abyss;Katabasis;Gravity Myth;Endless Embrace
+a Kevin Penkin
+@Code Geass|anime
+n Code Geass;Lelouch of the Rebellion;コードギアス
+c Lelouch vi Britannia;Lelouch Lamperouge;Suzaku Kururugi;Kallen Kozuki;Nunnally
+g Lelouch;Suzaku;C.C.;Kallen
+s Colors FLOW;O2 Orange Range;Kaidoku Funou;Hitomi no Tsubasa;Yuukyou Seishunka;Mosaic Kakera;WORLD END FLOW;Continued Story;Stories Hitomi;Madder Sky
+a Kotaro Nakagawa;Hitomi Kuroishi;Ali Project
+@Cowboy Bebop|anime
+n Cowboy Bebop;カウボーイビバップ
+c Spike Spiegel;Jet Black Bebop;Faye Valentine;Edward Wong;Ein Bebop;Vicious Bebop
+s Tank!;Tank Seatbelts;The Real Folk Blues;Real Folk Blues;Space Lion;Blue Seatbelts;Rush Seatbelts;Bad Dog No Biscuits;Green Bird;Rain Seatbelts;Call Me Call Me;Adieu Seatbelts;Waltz for Zizi;Gotta Knock a Little Harder;Goodnight Julia;Piano Black Bebop;The Egg and I;Mushroom Hunting;Ask DNA
+a Yoko Kanno;Seatbelts;The Seatbelts
+@Gurren Lagann|anime
+n Gurren Lagann;Tengen Toppa Gurren Lagann;TTGL;天元突破グレンラガン
+c Kamina;Simon the Digger;Yoko Littner;Nia Teppelin;Lordgenome;Viral Gurren
+s Sorairo Days;Libera Me from Hell;Row Row Fight the Power;Happily Ever After Gurren;Nikopol;To Hell with Gattai
+a Shoko Nakagawa
+@Fate|anime
+n Fate/stay night;Fate Stay Night;Fate/Zero;Fate Zero;Fate/Grand Order;Fate Grand Order;FGO;Unlimited Blade Works;Heaven's Feel;Heavens Feel;Fate/Apocrypha;Carnival Phantasm;Type-Moon;Tsukihime;Fate Extra;フェイト
+c Artoria Pendragon;Shirou Emiya;Rin Tohsaka;Sakura Matou;Kiritsugu Emiya;Gilgamesh Fate;Kirei Kotomine;Illyasviel von Einzbern;Archer Emiya;Cu Chulainn;Waver Velvet;Rider Iskandar;Mash Kyrielight;Saber Fate;Berserker Heracles;Arcueid Brunestud
+g Emiya;Saber;Gilgamesh;Tohsaka;Illya;Archer
+s Brave Shine;Last Stardust;ideal white;Hana no Uta;I beg you Aimer;Haru wa Yuku;Oath Sign;to the beginning;Sora wa Takaku Kaze wa Utau;Memoria Eir Aoi;Point Zero;The Battle Is to the Strong;Emiya Theme;Emiya's Theme;Disillusion;This Illusion;Sword of Promised Victory;Kiritsugu's Theme;Ring Your Bell;Seigi no Mikata to Shite;Bab-ilu;Phantasm Fate;Shikisai Maaya;Ascension of the Starry
+a Kalafina;Hideyuki Fukasawa;Aimer;Yuki Kajiura
+@Puella Magi Madoka Magica|anime
+n Madoka Magica;Puella Magi Madoka Magica;Mahou Shoujo Madoka Magica;Madoka Rebellion;Magia Record;PMMM;まどか☆マギカ
+c Madoka Kaname;Homura Akemi;Mami Tomoe;Sayaka Miki;Kyoko Sakura;Kyubey;Walpurgisnacht
+g Madoka;Homura;Mami;Sayaka;Kyubey
+s Connect ClariS;Magia Kalafina;Sis Puella Magica;Credens Justitiam;Decretum;Luminous ClariS;Colorful ClariS;Hikari Furu;Surgam Identidem;Venari Strigas;Sagitta Luminis;Symposium Magarum;Pergo Pugnare;Puella in Somnio;Kimi no Gin no Niwa;Misterioso Madoka;Numquam Vincar;Nux Walpurgis;Absolute Configuration
+a ClariS;Yuki Kajiura;Kalafina
+@The Promised Neverland|anime
+n The Promised Neverland;Yakusoku no Neverland;約束のネバーランド
+c Emma Neverland;Norman Neverland;Ray Neverland;Isabella Neverland
+s Isabella's Lullaby;Isabellas Lullaby;Touch Off;Zettai Zetsubou;Lamp Neverland;Identity Kiro Akiyama;63194;Mahou Neverland
+a Takahiro Obata
+@Clannad and Key|anime
+n Clannad;Clannad After Story;Angel Beats;Air TV;Kanon Key;Little Busters;Charlotte Anime;Rewrite Key;Key Visual Arts;クラナド
+c Nagisa Furukawa;Tomoya Okazaki;Ushio Okazaki;Kotomi Ichinose;Kanade Tachibana;Yuri Nakamura;Otonashi Yuzuru;Fuko Ibuki;Kyou Fujibayashi
+g Nagisa;Ushio;Kanade
+s Dango Daikazoku;Dango;Nagisa Clannad;The Place Where Wishes Come True;Toki wo Kizamu Uta;Chiisana Te no Hira;Mag Mell;Shionari;Town Flow of Time People;Roaring Tides;My Soul Your Beats;My Soul, Your Beats;Brave Song;Ichiban no Takaramono;Theme of SSS;Thousand Enemies;Crow Song;Alchemy GirlsDeMo;Natsukage;Tori no Uta;Aozora Air;Farewell Song;Last Regrets;Bravely You;Yake Ochinai Tsubasa;Little Busters!;Alicemagic
+a Jun Maeda;Lia;Shinji Orito;Magome Togoshi;Girls Dead Monster
+@Genshin Impact|game
+n Genshin Impact;Genshin;Mondstadt;Liyue;Inazuma;Sumeru;Fontaine Genshin;Natlan;Teyvat;原神
+c Raiden Shogun;Zhongli;Venti;Childe;Tartaglia Genshin;Hu Tao;Ganyu;Keqing;Kaedehara Kazuha;Yae Miko;Nahida;Furina;Neuvillette;Scaramouche;Dvalin;Paimon;Klee Genshin;La Signora;Arlecchino Genshin;Xiao Genshin;Mavuika;Wanderer Genshin;Barbara Genshin;Albedo Genshin;Kamisato Ayaka;Kamisato Ayato
+g Venti;Zhongli;Xiao;Furina;Raiden;Nahida;Ganyu;Klee
+s Rage Beneath the Mountains;Dance of Aphros;Moonlike Smile;Devastation and Redemption;Emberfire;Dawn Winery Theme;A Day in Mondstadt;Another Day in Mondstadt;Starlit Past;Dream Aria;Liyue Theme;Mondstadt Theme;The Edict of Absolution;Overlord of the Thunderstorm;Duel in the Mist;Polumnia Omnia;God-Devouring Mania;La Vaguelette;Peach Regards;Caelestinum Finale Termini;Contemplation in Snow;Symphony of Boreal Wind;Wrath of Monoceros Caeli;Termination of Desires;Le Souvenir avec le Crepuscule;Le Souvenir
+a Yu-Peng Chen;HOYO-MiX;HOYO MiX;Yupeng Chen
+@Honkai|game
+n Honkai Star Rail;Honkai Impact;Honkai Impact 3rd;Honkai;HSR;Penacony;Zenless Zone Zero;ZZZ Hoyo;New Eridu;Wuthering Waves;崩壊
+c Kafka Star Rail;Firefly Star Rail;Acheron;Robin Star Rail;Dan Heng;March 7th;Cocolia;Himeko;Bronya Zaychik;Kiana Kaslana;Raiden Mei;Elysia;Black Swan Star Rail;Aventurine;Sunday Star Rail;Jingliu;Castorice;Phainon;Ellen Joe;Miyabi Hoshimi;Jane Doe ZZZ
+g Firefly;Kafka;Acheron;Elysia;Cocolia;Castorice
+s Wildfire Star Rail;Sway to My Beat in Cosmos;White Night Star Rail;If I Can Stop One Heart from Breaking;Hope Is the Thing with Feathers;Had I Not Seen the Sun;Moon Halo;Cyberangel;Rubia Honkai;Regression Honkai;Dual Ego;Befall;TruE;Oaths Honkai;Interstellar Journey;Space Walk Star Rail;Svah Sanishyu;Embers Star Rail;WHITE NIGHT;Nameless Faces;Inside Star Rail;Dawn Wind;DAMIDAMI
+a HOYO-MiX;Chevy;Robin Honkai;TetraCalyx
+@Hollow Knight|game
+n Hollow Knight;Silksong;Hallownest;Hollow Knight Silksong
+c Hornet Hollow Knight;Grimm Troupe;Nightmare King Grimm;Troupe Master Grimm;Mantis Lords;Sealed Vessel;Radiance Hollow Knight;Pure Vessel;Dung Defender;White Lady;Pale King;Soul Master;Broken Vessel;Sisters of Battle;Zote;Quirrel;Lace Silksong;Grand Mother Silk;Cocoon Silksong
+g Hornet;Grimm;Zote;Lace
+s City of Tears;Greenpath;Dirtmouth;Crossroads Hollow Knight;Resting Grounds;Reflection Hollow Knight;White Palace;Crystal Peak;Kingdom's Edge;Fungal Wastes;Queen's Gardens;Decisive Battle Hollow Knight;Hollow Knight Theme;Enter Hallownest;Deepnest;Daughter of Hallownest;Moss Grotto;Bonebottom;The Citadel Silksong
+a Christopher Larkin
+@Celeste|game
+n Celeste Game;Celeste OST;Celeste Farewell;Celeste B-Sides;Celeste Classic
+c Madeline Celeste;Badeline;Theo Celeste;Mr Oshiro;Granny Celeste;Oshiro
+g Madeline;Badeline;Oshiro
+s Resurrections;Resurrections Badeline;First Steps Celeste;Reach for the Summit;Scattered and Lost;Quiet and Falling;Confronting Myself;Madeline and Theo;Spirit of Hospitality;Anxiety Celeste;In the Mirror;Checking In;Little Goth;Starjump;Exhale Celeste;Postcard from Celeste Mountain;Prologue Celeste;My Dearest Friends;Fear of the Unknown;Beyond the Heart;Awake Celeste;Joy of Remembrance;Heavy and Frail;Pointless Machines;Core Celeste
+a Lena Raine
+@Omori|game
+n OMORI;Omori OST;Headspace Omori;オモリ
+c Basil Omori;Sunny Omori;Mari Omori;Aubrey Omori;Hero Omori;Kel Omori;Sweetheart Omori;Omori Something;Space Ex-Boyfriend;Captain Spaceboy
+s Duet;Omori Duet;Final Duet;My Time Bo En;My Time;Lost at a Sleepover;White Space;By Your Side Omori;Spaces In-between;OMORI Theme;World's End Valentine;Alter Omori;Oyasumi;Oyasumi Omori;Good Morning Omori;Bready Steady Go;Trouble Brewing;Let's Get Together Now;Tussle Among Trees;Acrophobia;Title Omori;Three Bar Logos;You Were Wrong Go Back;Crossroads Omori;I Prefer My Pizza 90% Grease;It Means Everything;Remember to Take Showers;Not Sick
+a Jami Lynne;bo en;Slime Girls;Pedro Silva
+@Terraria|game
+n Terraria;Terraria Calamity;Calamity Mod;Terraria Thorium;Otherworld Terraria
+c Moon Lord;Empress of Light;Eye of Cthulhu;Wall of Flesh;Plantera;Duke Fishron;Skeletron;Supreme Calamitas;Devourer of Gods;Yharon;Golem Terraria;Queen Bee Terraria;Queen Slime;Exo Mechs;Astrum Deus;Providence Calamity
+g Calamitas;Yharon
+s Stained Brutal Calamity;Stained, Brutal Calamity;Raw Unfiltered Calamity;Scourge of the Universe;Universal Collapse;Roar of the Jungle Dragon;Unholy Ambush;Unholy Insurgency;Boss 1 Terraria;Boss 2 Terraria;Overworld Day Terraria;Overworld Terraria;Underground Terraria;Jungle Terraria;Interlude Calamity;Treasures Within the Abomination;Guardian of the Former Seas;Storm Before Calm;Windy Day Terraria;Lunar Boss;Siren's Call;The Step Below Hell;Fly of Beelzebub;Left Alone Calamity;Murderswarm;Return to Slime;1NF3S+@+!0N
+a Scott Lloyd Shelly;DM DOKURO;DM Dokuro
+@Cuphead|game
+n Cuphead;Don't Deal with the Devil;The Delicious Last Course
+c King Dice;Cala Maria;Djimmi the Great;Beppi the Clown;Grim Matchstick;Hilda Berg;Cagney Carnation;Baroness Von Bon Bon;Ribby and Croaks;Dr Kahl;Sally Stageplay;Rumor Honeybottoms;Captain Brineybeard;Werner Werman;Wally Warbles;Mugman;Chef Saltbaker;Goopy Le Grande
+s Floral Fury;Die House;Clip Joint Calamity;Threatenin Zeppelin;Ruse of an Ooze;Botanic Panic;Inkwell Isle;All Bets Are Off;One Hell of a Time;Sugarland Shimmy;Carnival Kerfuffle;Railroad Wrath;Fiery Frolic;Pyramid Peril;Aviary Action;Forest Follies;Funfair Fever;Murine Corps;Honeycomb Herald;High Seas Hi-Jinx;Dramatic Fanatic;Junkyard Jive;A Dish to Die For;Porkrind's Shop
+a Kristofer Maddigan
+@Final Fantasy|game
+n Final Fantasy;Final Fantasy VII;Final Fantasy 7;FF7;FFVII;FFX;FF10;FF14;FFXIV;FF6;FFVI;FF8;FF9;FFXV;FF15;FFXVI;FF16;FF4;FF5;FF13;Crisis Core;Advent Children;Shadowbringers;Endwalker;Kingdom of Final Fantasy;ファイナルファンタジー
+c Cloud Strife;Sephiroth;Aerith Gainsborough;Tifa Lockhart;Zack Fair;Kefka Palazzo;Kefka;Vivi Ornitier;Squall Leonhart;Tidus;Yuna Final Fantasy;Barret Wallace;Vincent Valentine;Emet-Selch;Zidane Tribal;Kuja Final Fantasy;Gilgamesh Final Fantasy;Golbez;Terra Branford;Chocobo;Moogle;Noctis;Clive Rosfield;Jecht;Hades FF14
+g Aerith;Tifa;Cloud;Zack;Terra;Celes;Vivi;Jenova;Lightning
+s One Winged Angel;One-Winged Angel;Aerith's Theme;Aeriths Theme;Aeris Theme;Aeris's Theme;Tifa's Theme;Tifas Theme;To Zanarkand;Zanarkand;Those Who Fight;Those Who Fight Further;Let the Battles Begin;JENOVA;J-E-N-O-V-A;Main Theme of Final Fantasy VII;Prelude Final Fantasy;Dancing Mad;Terra's Theme;Terras Theme;Aria di Mezzo Carattere;Celes Theme;Decisive Battle FF6;Battle on the Big Bridge;Clash on the Big Bridge;Eyes on Me;Liberi Fatali;Balamb Garden;The Man with the Machine Gun;Force Your Way;Don't Be Afraid FF8;Melodies of Life;Vamo Alla Flamenco;You're Not Alone FF9;Suteki da ne;Otherworld FFX;Seymour Battle;Jecht's Theme;Victory Fanfare;Chocobo Theme;Answers FFXIV;Dragonsong;Shadowbringers Theme;Close in the Distance;Ultima FFXIV;Oblivion FFXIV;Rise FFXIV;Metal Brute Justice;Somnus;Apocalypsis Noctis;Blinded by Light;Theme of Love FF4;The Red Wings;Anxious Heart;Cosmo Canyon;Bombing Mission;Gold Saucer;Hollow FF7;To Tomorrow;Without Me FF13;Fang's Theme;The Price of Freedom;Cid's Theme;Rufus Welcoming Ceremony;Loop Demi
+a Nobuo Uematsu;Masayoshi Soken;Masashi Hamauzu;Yoko Shimomura FF
+@Kingdom Hearts|game
+n Kingdom Hearts;KH1;KH2;KH3;Birth by Sleep;Dream Drop Distance;Chain of Memories;キングダムハーツ
+c Sora Kingdom Hearts;Riku Kingdom Hearts;Kairi;Roxas;Axel Kingdom Hearts;Xion;Ansem;Xemnas;Xehanort;Organization XIII;Terra-Xehanort;Vanitas;Aqua Kingdom Hearts;Ventus
+g Roxas;Sora;Kairi;Riku;Axel;Xion;Aqua;Vanitas;Namine
+s Dearly Beloved;Simple and Clean;Sanctuary Utada;Passion Utada;Hikari Utada;Traverse Town;Sinister Sundown;Lazy Afternoons;Working Together KH;The Other Promise;Vector to the Heavens;Roxas Theme;Roxass Theme;Xions Theme;Hollow Bastion;Destati;Forze del Male;Destiny Islands;Rage Awakened;L'Impeto Oscuro;L'Oscurita dell'Ignoto;Darkness of the Unknown;Face My Fears;Don't Think Twice;Night of Fate;Fragments of Sorrow;Vim and Vigor;Twilight Town;Sacred Moon;Tension Rising;Rowdy Rumble;Another Side;Guardando nel Buio
+a Yoko Shimomura;Utada Hikaru
+@NieR|game
+n NieR;NieR Automata;Nier Replicant;Nier Gestalt;Drakengard;ニーア
+c Kaine;Emil Nier;Pascal Nier;A2 Nier;Devola and Popola;Adam and Eve Nier;YoRHa 2B;Simone Nier;Beauvoir;Yonah;Grimoire Weiss
+s Weight of the World;City Ruins;City Ruins Rays of Light;Amusement Park Nier;A Beautiful Song;Vague Hope;Bipolar Nightmare;Alien Manifestation;Peaceful Sleep;Song of the Ancients;Kaine Salvation;Kaine Escape;Emil Karma;Emil Despair;Emil Sacrifice;Shadowlord;Ashes of Dreams;The Wretched Automatons;Snow in Summer;Grandma Nier;Hills of Radiant Winds;Dependent Weakling;Memories of Dust;The Tower Nier;Birth of a Wish;Fortress of Lies;Forest Kingdom Nier;Dark Colossus;Possessed by Disease;Mourning Nier;Voice of No Return;End of the Unknown;Rays of Light;Dispossession;Gods Bound by Rules
+a Keiichi Okabe;Keigo Hoashi;Emi Evans;MONACA
+@Dark Souls and FromSoftware|game
+n Dark Souls;Elden Ring;Bloodborne;Sekiro;Demon's Souls;Demons Souls;Dark Souls 3;Dark Souls 2;DS3 OST;Shadow of the Erdtree;Armored Core;FromSoftware;Nightreign;ダークソウル
+c Gwyn Lord of Cinder;Artorias;Ornstein and Smough;Soul of Cinder;Slave Knight Gael;Ludwig the Holy Blade;Ludwig the Accursed;Lady Maria;Gehrman;Malenia Blade of Miquella;Malenia;Radagon;Starscourge Radahn;Radahn;Morgott;Maliketh;Isshin the Sword Saint;Isshin;Genichiro;Lady Butterfly;Guardian Ape;Nameless King;Dancer of the Boreal Valley;Pontiff Sulyvahn;Abyss Watchers;Sister Friede;Dark Souls Gwyn;Great Grey Wolf Sif;Moon Presence;Cleric Beast;Vicar Amelia;Godrick;Margit;Rennala;Messmer;Mohg;Godfrey First Elden Lord;Dragonslayer Armour
+g Gwyn;Artorias;Gehrman;Radahn;Gael;Sif;Maria
+s Gwyn Lord of Cinder Theme;Plin Plin Plon;Firelink Shrine;Majula;The First Hunter;The Hunter's Dream;Hunters Dream;Lullaby for Mergo;Mergo's Wet Nurse;The Final Battle Elden Ring;Regal Ancestor Spirit;Elden Beast;Epilogue Dark Souls 3;Premonition Dark Souls;Secunda;Moonlit Melody;Song of Honor;Lament of the Damned;Rusted Pride;Steel Haze;Father Ariandel;Laurence the First Vicar
+a Motoi Sakuraba;Yuka Kitamura;Tsukasa Saitoh;Shunsuke Kida
+@Metal Gear|game
+n Metal Gear;Metal Gear Solid;Metal Gear Rising;MGS;MGR;Metal Gear Rising Revengeance;Snake Eater;Phantom Pain;Peace Walker;MGS3;MGSV;Guns of the Patriots
+c Solid Snake;Big Boss;Raiden Metal Gear;Senator Armstrong;Jetstream Sam;Bladewolf;Monsoon Metal Gear;Sundowner;Mistral Metal Gear;Revolver Ocelot;Liquid Snake;The Boss MGS;Quiet MGS;Venom Snake;Metal Gear Ray;Metal Gear Excelsus
+g Armstrong;Sundowner;Ocelot
+s Rules of Nature;It Has to Be This Way;The Only Thing I Know for Real;Only Thing I Know for Real;A Stranger I Remain;Stains of Time;Red Sun MGR;Collective Consciousness;The Hot Wind Blowing;Return to Ashes;Dark Skies MGR;I'm My Own Master Now;A Soul Can't Be Cut;The War Still Rages Within;Snake Eater Theme;The Best Is Yet to Come;Sins of the Father;Here's to You MGS;Quiet's Theme;Encounter MGS;Heavens Divide;Way to Fall;Can't Say Goodbye to Yesterday;Calling to the Night;Love Theme MGS4;Old Snake;Father and Son MGS4
+a Jamie Christopherson;Harry Gregson-Williams;Akihiro Honda;Cynthia Harrell
+@Devil May Cry|game
+n Devil May Cry;DMC5;DMC 5;DMC3;DMC4;デビルメイクライ
+c Dante Devil May Cry;Vergil;Nero DMC;Lady DMC;Trish DMC;Urizen;Virgil DMC
+g Vergil;Dante;Nero
+s Bury the Light;Devil Trigger;Subhuman;Crimson Cloud;Devils Never Cry;Shall Never Surrender;The Time Has Come DMC;Lock and Load DMC;Taste the Blood;Vergil Battle;Legacy DMC5;Silver Bullet DMC5;Unwavering Bravery;I Am the Storm That Is Approaching
+a Casey Edwards;Ali Edwards;Victor Borba;Tetsuya Shibata
+@Doom|game
+n DOOM Eternal;Doom 2016;Doom II;Doom OST;Doom E1M1;Doom The Dark Ages;IDKFA
+c Doomguy;Doom Slayer;Cyberdemon;Marauder Doom;Khan Maykr;Icon of Sin
+s At Doom's Gate;At Dooms Gate;BFG Division;Rip and Tear;The Only Thing They Fear Is You;Only Thing They Fear Is You;E1M1;E1M8;Meathook;Super Gore Nest;Flesh and Metal;Running from Evil;Hell on Earth Doom;Cultist Base;The Dave D Taylor Blues;Mastermind Doom;Rust Dust and Guts
+a Mick Gordon;Bobby Prince;Andrew Hulshult
+@Ultrakill|game
+n ULTRAKILL;Ultra Kill
+c Minos Prime;Sisyphus Prime;Gabriel Ultrakill;V1 Ultrakill;V2 Ultrakill;Mirage Ultrakill;Something Wicked Ultrakill;Flesh Prison;Corpse of King Minos
+g Gabriel;Minos;Sisyphus
+s Order Ultrakill;War Ultrakill;Versus Ultrakill;The Cyber Grind;Cyber Grind;Tenebre Rosso Sangue;Death Odyssey;The World Looks White;The World Looks Red;Divine Intervention;The Fire Is Gone;Into the Fire Ultrakill;Unstoppable Force;Cerberus Ultrakill;Pandemonium;Altars of Apostasy;Castle Vein;Duel Ultrakill;Panic Betrayer;Dancer in the Darkness;Sands of Tide;Bull of Hell;Requiem Ultrakill;Cold Winds Ultrakill;Deep Blue Ultrakill;Danse Macabre Ultrakill
+a Heaven Pierce Her;Meganeko;KEYGEN CHURCH
+@Pizza Tower|game
+n Pizza Tower
+c Peppino;Peppino Spaghetti;Pizzaface;Pizza Head;The Noise Pizza Tower;Gustavo and Brick;Fake Peppino;Pepperman;Noisette;The Vigilante Pizza Tower
+s It's Pizza Time;Its Pizza Time;The Death That I Deservioli;Unexpectancy;World Wide Noise;Funiculi Holiday;Bye Bye There;Mondays Pizza Tower;Unearthly Blues;Cold Spaghetti;Oregano Desert;Tropical Crust;Hot Spaghetti;Thousand March;Pesto Anchovi;Bite the Crust;Pepperman Strikes
+a Mr Sauceman;ClascyJitto;Mr. Sauceman
+@Among Us|game
+n Among Us;Amogus
+s Among Us Drip;Among Drip;Amogus Drip
+a Leonz
+@Geometry Dash|game
+n Geometry Dash;GD Level;Geometry Dash Meltdown;Geometry Dash SubZero;Geometry Dash World;RobTop
+s Stereo Madness;Back on Track;Polargeist;Dry Out;Base After Base;Can't Let Go GD;Cant Let Go Geometry;Jumper GD;Time Machine GD;Cycles GD;xStep;Clutterfunk;Theory of Everything;Theory of Everything 2;Electroman Adventures;Clubstep;Electrodynamix;Hexagon Force;Blast Processing;Geometrical Dominator;Deadlocked;Fingerdash;Dash MDK;Press Start MDK;Nock Em;Power Trip Boom;At the Speed of Light;Bloodbath;Aftermath GD;Tidal Wave GD;Sonic Wave;Cataclysm GD;Slaughterhouse GD;Acu GD;Nine Circles;Problematic F-777;Jumper Waterflame;Glorious Morning;Airborne Robots;Deadlocked F-777;Ludicrous Speed;Sonic Blaster;Double Dash;The Seven Seas;Viking Arena;Space Battle F-777;Isolation Nighthawk22;Endgame GD
+a F-777;Waterflame;ForeverBound;DJVI;DJ-Nate;Dex Arson;MDK;Dimrain47;Creo;ParagonX9;Boom Kitty;Bossfight;TheFatRat GD;Xtrullor;Kordhell GD
+@Team Fortress 2|game
+n Team Fortress 2;TF2;Meet the Team
+c Heavy Weapons Guy;Saxton Hale;Pyrovision
+s Rocket Jump Waltz;Faster Than a Speeding Bullet;More Gun;Right Behind You;Medic TF2;A Little Heart to Heart;Dreams of Cruelty;The Art of War TF2;Petite Chou-fleur;Archimedes TF2;Red Triumphs;MEDIC!;Haunted Fortress;Yeti Park;The Calm TF2;Playing with Danger;Soldier of Dance;Magnum Force;Rise of the Living Bread;Fight Songs;Intruder Alert;Upgrade Station;ERECTIN' A RIVER;Erectin a River;TF2 Theme;Team Fortress 2 Main Theme;Stock TF2;Drunken Pipe Bomb
+a Mike Morasky;Valve Studio Orchestra
+@Portal and Half-Life|game
+n Portal 2;Portal Game;Half-Life;Half Life 2;Black Mesa;Aperture Science;Half-Life Alyx;Portal Reloaded
+c GLaDOS;Wheatley;Gordon Freeman;Chell;Cave Johnson;G-Man;Companion Cube
+s Still Alive;Want You Gone;Cara Mia Addio;Cara Mia;Reconstructing Science;Triage at Dawn;CP Violation;Hazardous Environments;Vortal Combat;Your New Beginning;Exile Vilify;Bombs for Throwing at You;9999999;The Part Where He Kills You;Robots FTW;4000 Degrees Kelvin;Apprehension and Evasion;Forget About Freeman;Surface Tension Black Mesa
+a Kelly Bailey;Jonathan Coulton;Joel Nielsen;Ellen McLain;Mike Morasky
+@Halo|game
+n Halo Combat Evolved;Halo 2;Halo 3;Halo Reach;Halo Theme;Halo OST;Halo 3 ODST;Halo Infinite
+c Master Chief;Cortana;Arbiter Halo;Noble Six;Sergeant Johnson
+s Halo Main Theme;Halo Theme Mjolnir Mix;Mjolnir Mix;Never Forget Halo;Finish the Fight;One Final Effort;Deference for Darkness;Truth and Reconciliation;Rock Anthem for Saving the World;Under Cover of Night;In Amber Clad;Impend;Warthog Run;Heretic Hero;Blow Me Away;Peril Halo;Behold a Pale Horse;Unforgotten
+a Martin O'Donnell;Marty O'Donnell;Michael Salvatori
+@The Elder Scrolls|game
+n Skyrim;Elder Scrolls;Morrowind;Oblivion OST;Elder Scrolls V;TES V
+c Alduin;Paarthurnax;Dovahkiin;Dragonborn Skyrim;Sheogorath
+s Dragonborn;The Dragonborn Comes;Secunda Skyrim;Far Horizons;Sovngarde;Song of the Dragonborn;Ragnar the Red;Age of Aggression;Age of Oppression;Nerevar Rising;Call of Magic;Reign of the Septims;Tale of the Tongues;The Streets of Whiterun;Streets of Whiterun;Awake Skyrim;From Past to Present;Kyne's Peace;Ancient Stones;One They Fear
+a Jeremy Soule;Malukah
+@Fallout|game
+n Fallout New Vegas;Fallout 4;Fallout 3;Fallout 76;Fallout OST;New Vegas
+c Mr House Fallout;Caesars Legion;Vault Boy;Benny New Vegas
+s Big Iron;Ain't That a Kick in the Head;I Don't Want to Set the World on Fire;Maybe The Ink Spots;Johnny Guitar;Atom Bomb Baby;Blue Moon Fallout;Crawl Out Through the Fallout;Jingle Jangle Jingle;Fallout 4 Theme;Uranium Fever;Heartaches by the Number;Butcher Pete
+a Inon Zur;Marty Robbins;The Ink Spots
+@The Witcher|game
+n The Witcher;Witcher 3;The Witcher 3;Wild Hunt;Wiedźmin
+c Geralt of Rivia;Yennefer;Ciri;Triss Merigold;Dandelion Witcher;Jaskier;Gaunter O'Dimm;Vesemir
+g Geralt;Ciri;Yennefer
+s Toss a Coin to Your Witcher;The Wolven Storm;Wolven Storm;Priscilla's Song;Silver for Monsters;Steel for Humans;Kaer Morhen;Geralt of Rivia Theme;Ladies of the Woods;The Fields of Ard Skellig;Merchants of Novigrad;Hunt or Be Hunted;Lullaby of Woe;The Trail Witcher;The Slopes of the Blessure;Burn Butcher Burn
+a Mikolai Stroinski;Percival Schuttenbach;Sonya Belousova
+@League of Legends|game
+n League of Legends;Arcane;K/DA;KDA League;Pentakill;True Damage;HEARTSTEEL;LoL Worlds;Summoner's Rift;Arcane League of Legends
+c Jinx Arcane;Vi Arcane;Silco;Caitlyn Kiramman;Ekko Arcane;Viktor Arcane;Jayce Talis;Mel Medarda;Aurelion Sol;Isha Arcane;Vander Arcane;Ambessa
+g Jinx;Vi;Silco;Ekko;Jayce;Viktor
+s Enemy Imagine Dragons;Get Jinxed;Legends Never Die;RISE League;Warriors Imagine Dragons;Warriors 2WEI;POP/STARS;POP STARS;Pop Stars KDA;MORE KDA;THE BADDEST;GIANTS True Damage;Take Over League;Burn It All Down;STAR WALKIN;Star Walkin';GODS NewJeans;Heavy Is the Crown;Paranoia HEARTSTEEL;Awaken League;Phoenix League;Ignite Zedd;Goodbye Ramsey;What Could Have Been;Playground Bea Miller;Dirty Little Animals;Guns for Hire;Our Love Curtis;Misfit Toys;Dynasties and Dystopia;When Everything Went Wrong;Snakes Miyavi;Ma Meilleure Ennemie;Ashes and Blood;Paint the Town Blue;To Ashes and Blood;Sucker Arcane;The Line Twenty One Pilots;Come Play;I Can't Hear It Now;Remember Me d4vd;Blood Sweat & Tears Sheryl Lee;Lucky Arcane;Silver Scrapes;Curse of the Sad Mummy;Take Flight Zed;Phoenix Cailin Russo
+@Stardew Valley|game
+n Stardew Valley;Stardew;Haunted Chocolatier
+c Abigail Stardew;Sebastian Stardew;Mayor Lewis;Krobus;Junimo
+s Stardew Valley Overture;Spring It's a Big World Outside;The Valley Comes Alive;Wild Horseradish Jam;Summer Nature's Crescendo;Fall The Smell of Mushroom;Winter Nocturne of Ice;Dance of the Moonlight Jellies;Dance of the Moonlight Jellyfish;A Golden Star Was Born;Pelican Town;Country Shop;Distant Banjo;Ragnarok Stardew;Flower Dance;Violin Solo Stardew;The Stardrop Saloon
+a ConcernedApe
+@Splatoon|game
+n Splatoon;Splatoon 2;Splatoon 3;Octo Expansion;Side Order;スプラトゥーン
+c Squid Sisters;Off the Hook;Deep Cut Splatoon;Callie and Marie;Pearl and Marina;DJ Octavio;Dedf1sh;Frye Shiver Big Man
+s Calamari Inkantation;Splattack;Splattack!;Ebb & Flow;Color Pulse;Nasty Majesty;Acid Hues;Fly Octo Fly;Into the Light Splatoon;Tide Goes Out;City of Color;Ink Me Up;Bomb Rush Blush;Now or Never Splatoon;Anarchy Rainbow;Clickbait Splatoon;Shark Bytes;Endolphin Surge;Seasick Splatoon;Inkoming;Ink or Sink;Muck Warfare;Three Wishes Splatoon;Liquid Sunshine;Spacey Agent 3;Wave Prism;Shipwreckin
+a Toru Minegishi;Shiho Fujii
+@Animal Crossing|game
+n Animal Crossing;Animal Crossing New Horizons;New Leaf;ACNH;ACNL;Wild World Animal Crossing;どうぶつの森
+c Tom Nook;Isabelle Animal Crossing;K.K. Slider;KK Slider;Totakeke;Celeste Animal Crossing;Blathers;Brewster
+s Bubblegum K.K.;Bubblegum KK;K.K. Cruisin;KK Cruisin;K.K. House;Stale Cupcakes;Go K.K. Rider;K.K. Disco;Forest Life;K.K. Bossa;Welcome Horizons;Hypno K.K.;K.K. Slack-Key;K.K. Metal;The Roost;Able Sisters;5PM New Horizons;7PM New Leaf;Nook's Cranny
+a Kazumi Totaka
+@Kirby|game
+n Kirby;Kirby's Dream Land;Kirbys Dream Land;Kirby Super Star;Kirby Planet Robobot;Kirby Star Allies;Kirby Forgotten Land;Kirby's Return to Dream Land;Kirby Triple Deluxe;Kirby Air Ride;星のカービィ
+c King Dedede;Meta Knight;Marx Kirby;Magolor;Bandana Waddle Dee;Dark Matter Kirby;Galacta Knight;Marx Soul;Void Termina;Zero Two;Taranza;Sectonia;Susie Kirby;Star Dream;Fecto Elfilis;Fecto Forgo;Waddle Dee;Whispy Woods;Kracko;Elfilin
+g Magolor;Dedede;Marx
+s Gourmet Race;Green Greens;C-R-O-W-N-E-D;CROWNED;Dedede's Theme;Dededes Theme;Meta Knight's Revenge;Meta Knights Revenge;Heavy Lobster;0 Two;02 Battle;Vagrant Counting Song of Retrospection;Moonstruck Blossom;Pink Ball Activate;Pink Ball Revolution;Masked Dedede;Butter Building;Bubbly Clouds;Aeon Hero;Welcome to the New World Kirby;Running Through the New World;Two Planets Approach the Roche Limit;Fatal Error Kirby;Dancer in the Black Hole;Sullied Grace;The Adventure Begins Kirby;Fountain of Dreams;City Trial;Sand Canyon;Grape Garden;Yogurt Yard;Kirby's Victory Dance;Miracle Matter
+a Jun Ishikawa;Hirokazu Ando
+@EarthBound and Mother|game
+n EarthBound;Mother 3;Mother 2;Earthbound OST
+c Porky Minch;Giygas;Ness Earthbound;Lucas Mother;Flint Mother;Masked Man Mother;Mr Saturn;Claus Mother
+g Giygas;Porky;Ness;Lucas;Claus
+s Pollyanna;Pollyanna I Believe in You;Eight Melodies;Snowman Earthbound;Megalovania Radiation;Smiles and Tears;Onett Theme;Unfounded Revenge;Smashing Song of Praise;Love Theme Mother 3;Mother 3 Love Theme;Porky's Theme;Porkys Theme;Bein' Friends;Your Name Please;Kraken of the Sea;Mischievous Blues;And Yet Again a Leader;Strong One;Sanctuary Guardian;Because I Love You;Natural Killer Cyborg;Winters White;Fourside;Buzz Buzz's Prophecy;Humoresque of a Little Dog;Kraken Mother
+a Keiichi Suzuki;Hirokazu Tanaka;Shogo Sakai
+@Super Smash Bros|game
+n Super Smash Bros;Smash Bros;Smash Ultimate;SSBU;Smash Bros Brawl;Smash Melee;Subspace Emissary
+c Master Hand;Crazy Hand;Galeem;Dharkon;Tabuu;Giga Bowser
+s Lifelight;Galeem Theme;Final Destination Smash;Brawl Main Theme;Audi Famam Illius;Break the Targets;Menu Smash;Galeem Dharkon
+@Fire Emblem|game
+n Fire Emblem;Fire Emblem Three Houses;Fire Emblem Awakening;Fire Emblem Fates;Fire Emblem Engage;ファイアーエムブレム
+c Edelgard;Dimitri Fire Emblem;Claude von Riegan;Byleth;Chrom;Lucina;Robin Fire Emblem;Azura Fire Emblem;Marth;Grima
+g Edelgard;Azura;Lucina;Chrom
+s Id Purpose;Id (Purpose);Lost in Thoughts All Alone;Fodlan Winds;The Edge of Dawn;Edge of Dawn;Chasing Daybreak;God-Shattering Star;The Apex of the World;Apex of the World;Between Heaven and Earth;Conquest Ablaze;Don't Speak Her Name;Dont Speak Her Name;Id Hope;Tearing Through Heaven;Storm Clouds;Together We Ride;Blue Skies and a Battle;The Long Road Fire Emblem;Indomitable Will;You Have Power Like Mine
+a Yuka Tsujiyoko;Takeru Kanazaki;Hiroki Morishita
+@Xenoblade|game
+n Xenoblade;Xenoblade Chronicles;Xenoblade 2;Xenoblade 3;Xenoblade Chronicles X;Chrono Trigger;Chrono Cross;Xenogears;クロノ・トリガー
+c Shulk;Zanza;Metal Face;Mythra;Pyra;Malos;Magus Chrono;Lavos;Frog Chrono;Crono;Schala;Noah Xenoblade;Mio Xenoblade;Jin Xenoblade
+g Shulk;Magus;Schala;Lavos
+s You Will Know Our Names;Engage the Enemy;Gaur Plains;Mechanical Rhythm;Unfinished Battle;Counterattack Xenoblade;Satorl Marsh;Uraya;Gormott;Mor Ardain;Incoming!;Drifting Soul;Corridors of Time;Wind Scene;Frog's Theme;Frogs Theme;Chrono Trigger Main Theme;To Far Away Times;World Revolution;Battle with Magus;Schala's Theme;Secret of the Forest;Chrono Cross Scars of Time;Scars of Time;Time's Scar;Radical Dreamers;Undersea Palace;Black Omen;Robo's Theme;A Step Away;Off-Seer
+a Yasunori Mitsuda;ACE+
+@Castlevania|game
+n Castlevania;Symphony of the Night;Rondo of Blood;Order of Ecclesia;Aria of Sorrow;Akumajou Dracula;悪魔城ドラキュラ
+c Simon Belmont;Alucard Castlevania;Trevor Belmont;Richter Belmont;Dracula Castlevania;Soma Cruz;Maria Renard;Shanoa;Julius Belmont
+s Vampire Killer;Bloody Tears;Beginning Castlevania;Lost Painting;Dracula's Castle;Draculas Castle;Marble Gallery;Dance of Pales;Aquarius Castlevania;The Tragic Prince;Tragic Prince;Wood Carving Partita;Dance of Illusions;Heart of Fire;Wicked Child;Simon's Theme;Simon Belmont Theme;Divine Bloodlines;Opposing Bloodlines;An Empty Tome;Requiem for the Gods;Iron Blue Intention;Dance of Gold;Crystal Teardrops;Dwelling of Doom;Mad Forest;Stalker Castlevania;Cross a Fear;Abandoned Castle;Voyager Castlevania;Ruined Castle Corridor;Clock Tower Castlevania;I Am the Wind
+a Michiru Yamane;Kinuyo Yamashita
+@Mega Man|game
+n Mega Man;Megaman;Mega Man X;Rockman;Mega Man Zero;Mega Man 2;Mega Man Battle Network;ロックマン
+c Dr Wily;Dr. Wily;Proto Man;Sigma Mega Man;Bass Mega Man;Zero Mega Man;Storm Eagle;Spark Mandrill
+g Wily;Zero;Sigma
+s Dr Wily's Castle;Dr Wilys Castle;Wily's Castle;Dr. Wily Stage 1;Wily Stage;Storm Eagle Theme;Spark Mandrill Theme;Zero's Theme Mega Man;Opening Stage X;Bubble Man;Quick Man;Metal Man;Snake Man;Magnet Man;Spark Man;Air Man;Air Man ga Taosenai;Cannon Ball;Departure Zero 3;Password Mega Man;Theme of Zero;Flash Man;Top Man;Heat Man;Boss Mega Man X;Vile's Theme;Crimson Ice Mega Man
+@Guilty Gear|game
+n Guilty Gear;Guilty Gear Strive;GGST;Guilty Gear Xrd;BlazBlue
+c Sol Badguy;Ky Kiske;May Guilty Gear;Faust Guilty Gear;Ramlethal Valentine;Bridget Guilty Gear;I-No;Baiken;Potemkin Guilty Gear;Millia Rage;Zato-1;Axl Low;Chipp Zanuff;Happy Chaos;Testament Guilty Gear;Jack-O;Goldlewis Dickinson;Asuka R Kreutz;Nagoriyuki;Giovanna Guilty Gear;Leo Whitefang;Anji Mito;Dizzy Guilty Gear
+g Bridget;Baiken;Faust;Ramlethal
+s Smell of the Game;Find Your One Way;The Circle Guilty Gear;What Do You Fight For;Trigger Guilty Gear;Just Lean;The Town Inside Me;Alone Infection;Out of the Box Guilty Gear;Let Me Carve Your Way;Love the Subhuman Self;Necessary Discrepancy;Requiem Guilty Gear;Perfection Can't Please Me;Hellfire Guilty Gear;Rock Parade;Armor-Clad Faith;Disaster of Passion;Drift Guilty Gear;The Disaster of Passion;Holy Orders;Holy Orders Be Just or Be Dead;Like a Weed Naturally as a Matter of Course;Mirror of the World;Play the Hero;Extras Guilty Gear;The Roar of the Spark;The Kiss of Death;Symphony Guilty Gear;Society Guilty Gear;Ups and Downs Guilty Gear;Crawl Guilty Gear;Ride the Fire;Roar of the Spark;Meanless
+a Daisuke Ishiwatari;Naoki Hashimoto;AISHA
+@Street Fighter|game
+n Street Fighter;Street Fighter II;Street Fighter 2;Street Fighter 6;SF6;SFV;Street Fighter Alpha;Tekken;Tekken 7;Tekken 8;Mortal Kombat;King of Fighters;ストリートファイター
+c Guile;Chun-Li;Chun Li;M Bison;Dhalsim;Zangief;Blanka;Sagat;Akuma Street Fighter;Cammy;Cammy White;E Honda;Balrog;Vega Street Fighter;Evil Ryu;Ken Masters;Heihachi Mishima;Jin Kazama;Kazuya Mishima;Scorpion Mortal Kombat;Sub-Zero;Terry Bogard;Juri Han
+g Ryu;Ken;Guile;Cammy;Sagat;Vega;Akuma;Kazuya;Heihachi;Scorpion
+s Guile's Theme;Guiles Theme;Guile Theme;Ken's Theme;Kens Theme;Ryu's Theme;Ryus Theme;Chun-Li Theme;Vega Theme;Not on the Sidelines;Mortal Kombat Theme;Techno Syndrome;Esaka;Moonlit Wilderness;Sparking Tekken;Karma Tekken;Indestructible Street Fighter;Third Strike;Jazzy NYC;Kuniopolis
+@Tetris and arcade classics|game
+n Tetris;Tetris Effect;Pac-Man;Pacman;Pac Man;Space Invaders;Galaga;Donkey Kong;Bomberman;Bubble Bobble;Contra;Double Dragon;Outrun;Metal Slug;Ghosts n Goblins;DuckTales;Battletoads;Donkey Kong Country;DKC;DKC2;Banjo Kazooie;Banjo-Kazooie;Conker;GoldenEye 007;Crash Bandicoot;Spyro;Rayman;F-Zero;Star Fox;Metroid;Super Metroid;Ice Climber;Balloon Fight;Punch-Out;Plok;Earthworm Jim;Ecco the Dolphin;Streets of Rage;Golden Axe;Commander Keen
+c Diddy Kong;Dixie Kong;K Rool;King K Rool;Captain Falcon;Samus Aran;Ridley;Fox McCloud;Banjo and Kazooie;Gruntilda;Dr Neo Cortex;Blinky Pinky Inky
+s Korobeiniki;Tetris Theme;Tetris Theme A;Theme A Tetris;Aquatic Ambience;Aquatic Ambiance;Stickerbush Symphony;Stickerbrush Symphony;Bramble Blast;Gang-Plank Galleon;Gangplank Galleon;Jungle Hijinx;DK Island Swing;DK Rap;Fear Factory;Moon Theme;The Moon DuckTales;Big Blue;Mute City;Brinstar;Lower Norfair;Maridia;Corneria;Spiral Mountain;Click Clock Wood;Gobi's Valley;Super Metroid Theme;Magical Sound Shower;Splash Wave;Final Attack Metal Slug;Pac-Man Fever;Hot Head Bop;Forest Interlude;Krook's March;In a Snow-Bound Land;Madness Returns Rayman;Glade of Dreams;Castle Rock Rayman;Grannies World Tour
+a David Wise;Grant Kirkhope;Robin Beanland
+@Indie games|game
+n Ori and the Blind Forest;Ori and the Will of the Wisps;Shovel Knight;Super Meat Boy;The Binding of Isaac;Binding of Isaac;Cave Story;Bastion Game;Transistor Game;Hades Game;Hades OST;Hades II;Pyre Game;Risk of Rain;Risk of Rain 2;Enter the Gungeon;Dead Cells;Slay the Spire;Hotline Miami;Katana Zero;Hyper Light Drifter;FEZ;Limbo Game;Inside Game;Journey Game;Gris;Rain World;Outer Wilds;Disco Elysium;Lisa the Painful;LISA The Painful;Yume Nikki;OneShot;Oneshot Game;Night in the Woods;Doki Doki Literature Club;DDLC;Baldi's Basics;Hello Neighbor;Bendy and the Ink Machine;BATIM;Poppy Playtime;Garten of Banban;Rainbow Friends;Granny Game;Subnautica;Rimworld;Factorio;Satisfactory;Slime Rancher;A Short Hike;A Hat in Time;Everhood;Cassette Beasts;Balatro;Vampire Survivors;Lethal Company;Content Warning;REPO Game;Peak Game;Buckshot Roulette;Inscryption;Cult of the Lamb;Signalis;Faith the Unholy Trinity;Fear and Hunger;Fear & Hunger;Ib Game;Mad Father;The Witch's House;Expedition 33;Clair Obscur;Clair Obscur Expedition 33;Will You Snail;Rhythm Doctor;A Dance of Fire and Ice;ADOFAI;Rhythm Heaven;Crypt of the NecroDancer;osu!;Beat Saber;Just Shapes and Beats;Muse Dash;Arcaea;Phigros;Cytus;Deemo;Rhythm Games
+c Monika DDLC;Yuri DDLC;Natsuki DDLC;Sayori;Zagreus;Megaera;Quote Cave Story;Niko OneShot;Hat Kid;Mustache Girl;The Conductor Hat in Time;Bendy;Huggy Wuggy;Mommy Long Legs;CatNap;Catnap Poppy;Maelle;Verso Expedition 33;Gommage;Esquie;Tzeentch;Magdalene Isaac;Magdalene
+s Your Reality;Sayo-nara;Okay Everyone DDLC;Just Monika;Good Riddance;Good Riddance Eurydice;In the Blood Hades;No Escape Hades;God of the Dead;The House of Hades;Lament of Orpheus;Build That Wall;Mother I'm Here;Setting Sail Coming Home;Zia's Theme;We All Become;In Circles;Paper Boats;The Spine Transistor;Never to Return;Coalescence;Strike the Earth;Strike the Earth!;In the Halls of the Usurper;La Danse Macabre Shovel Knight;Balrog's Theme;Moonsong;Last Battle Cave Story;Gravity Cave Story;Ori Lost in the Storm;Light of Nibel;Forest Funk;Hydrogen;Hotline M.O.O.N.;Dust Hotline;Roller Mobster;Turf Main Theme;Le Perv;Click Katana Zero;Third District;Travelers Outer Wilds;Timber Hearth;14.3 Billion Years;Final Voyage Outer Wilds;Build Our Machine;Alicia Expedition 33;Lumiere Expedition 33;Lumière;Une Vie a t'aimer;Une vie à t'aimer;Une Vie a Peindre;Monoco;We Lost Expedition;Balatro Theme;Main Theme Balatro;70K Buckshot;General Release;Rush of Life;Train Fight;Death Wish Hat in Time;Picture Perfect;The Grand Finale Hat in Time;Scythe of Dawn;Mr Rain or Shine;On Little Cat Feet;Pretty Girls OneShot;Self Contained Universe;Shut Up and Dance Rhythm Doctor;Super Battle Worn Insomniac;Blue Zenith;Freedom Dive;FREEDOM DiVE;Ghost Rule Osu;Big Black;The Big Black;Image Material;Harumachi Clover;Rrhar'il;Spasmodic;Altale;Grievous Lady;Fracture Ray;Igallta;Rrharil;Tempestissimo;Bopping Banana;Karate Man;Remix 10;Ring of Fire Gungeon
+a Darren Korb;Jake Kaufman;Danny Baranowsky;Gareth Coker;Disasterpeace;Andrew Prahlow;Lorien Testard;Alice Duport-Percier;LudoWic;xi osu;Camellia;t+pazolite;Laur;Sakuzyo;Dan Salvato;LocalThunk;Ben Prunty;Chris Christodoulou;Pascal Michael Stiefel;Mike Klubnika
+@Little Nightmares and horror|game
+n Little Nightmares;Little Nightmares 2;Resident Evil;Resident Evil 4;Silent Hill;Silent Hill 2;Silent Hill 3;Outlast;Dead by Daylight;Amnesia Game;Clock Tower;Fatal Frame;Until Dawn;Alan Wake;Alan Wake 2;Mandela Catalogue;Backrooms;Slender;Slenderman;Halloween Theme;Saw Theme
+c Leon S Kennedy;Ada Wong;Albert Wesker;Lady Dimitrescu;Jill Valentine;Pyramid Head;James Sunderland;Heather Mason;Six Little Nightmares;Mr X Resident Evil;Nemesis Resident Evil;Ethan Winters;Michael Myers;Jigsaw Saw
+s Theme of Laura;Promise Reprise;Promise Silent Hill;Letter from Silence Heaven;You're Not Here;Youre Not Here;I Want Love Silent Hill;True Silent Hill;Room of Angel;Six's Theme;Sixs Theme;End of the Hall;Save Room;Secure Place;Serenity Resident Evil;Safe Haven RE;Go Tell Aunt Rhody;Take Control Old Gods;Herald of Darkness;Hello Zepp;Tubular Bells;Halloween Theme John Carpenter;Moonlight Sonata Resident Evil
+a Akira Yamaoka;Tobias Lilja;John Carpenter;Mary Elizabeth McGlynn;Old Gods of Asgard;Poets of the Fall
+@Star Wars|film
+n Star Wars;The Mandalorian;Mandalorian;Clone Wars;Rogue One;Knights of the Old Republic
+c Darth Vader;Luke Skywalker;Princess Leia;Obi-Wan Kenobi;Anakin Skywalker;Kylo Ren;Boba Fett;Yoda;Darth Maul;General Grievous;Grogu;Baby Yoda;Han Solo;Ahsoka Tano;Palpatine;Darth Plagueis;Emperor Palpatine
+g Anakin;Vader;Yoda;Leia;Rey;Grievous
+s Imperial March;The Imperial March;Duel of the Fates;Cantina Band;Cantina;Binary Sunset;Force Theme;Across the Stars;Battle of the Heroes;Star Wars Main Theme;The Throne Room;Yoda's Theme;Rey's Theme;Reys Theme;March of the Resistance;Victory Celebration;Ewok Celebration;Yub Nub;The Mandalorian Theme;Anakin vs Obi-Wan;Princess Leias Theme;Mad About Me;Anakin's Betrayal;Anakins Betrayal
+a John Williams Star Wars;Ludwig Goransson
+@Harry Potter|film
+n Harry Potter;Hogwarts;Hogwarts Legacy;Fantastic Beasts;Prisoner of Azkaban;Half-Blood Prince;Deathly Hallows
+c Hermione Granger;Ron Weasley;Lord Voldemort;Severus Snape;Sirius Black;Albus Dumbledore;Draco Malfoy;Hagrid
+g Hermione;Voldemort;Snape;Dumbledore;Hedwig
+s Hedwig's Theme;Hedwigs Theme;Hedwig Theme;Lily's Theme;Lilys Theme;Double Trouble;A Window to the Past;Leaving Hogwarts;Harry's Wondrous World;Fawkes the Phoenix;Buckbeak's Flight;Dumbledore's Farewell;Dumbledores Farewell;In Noctem;Obliviate;Courtyard Apocalypse;Mischief Managed;Statues Harry Potter;A Journey to Hogwarts
+@Lord of the Rings|film
+n Lord of the Rings;LOTR;The Hobbit;Fellowship of the Ring;The Two Towers;Return of the King;Rings of Power;Middle-earth;Middle Earth
+c Gandalf;Frodo Baggins;Aragorn;Legolas;Gollum;Samwise Gamgee;Sauron;Bilbo Baggins;Thorin Oakenshield;Galadriel;Saruman;Arwen;Smeagol;Boromir
+s Concerning Hobbits;The Shire;May It Be;Into the West;The Bridge of Khazad Dum;Bridge of Khazad-dum;Rohan Theme;Riders of Rohan;Isengard;Isengard Theme;Gondor Theme;Edge of Night;Misty Mountains;The Misty Mountains Cold;Far Over the Misty Mountains Cold;I See Fire;The Last Goodbye;Song of the Lonely Mountain;Lothlorien;In Dreams;The Breaking of the Fellowship;Gollum's Song;Lighting of the Beacons;Evenstar;Many Meetings
+a Howard Shore
+@Disney and Pixar|film
+n Disney;Pixar;Frozen 2;Encanto;Moana;The Lion King;Lion King;Aladdin;Beauty and the Beast;The Little Mermaid;Tangled;Mulan;Toy Story;Coco Pixar;Finding Nemo;Ratatouille;The Incredibles;Monsters Inc;Inside Out;Inside Out 2;Wall-E;Zootopia;Lilo and Stitch;Winnie the Pooh;Mary Poppins;The Jungle Book;Jungle Book;Hercules Disney;Pocahontas;Tarzan Disney;Snow White;Cinderella Disney;Sleeping Beauty;Gravity Falls;Phineas and Ferb;Mickey Mouse;Hunchback of Notre Dame;High School Musical;Descendants;Nightmare Before Christmas;Pirates of the Caribbean;Owl House;The Owl House;Amphibia;DuckTales 2017;Kim Possible
+c Jack Sparrow;Davy Jones;Elsa Frozen;Simba;Mufasa;Buzz Lightyear;Jack Skellington;Bill Cipher;Dipper Pines;Mabel Pines;Doofenshmirtz;Perry the Platypus;Bruno Madrigal;Maui Moana;Tamatoa;Te Fiti;Scar Lion King;Ursula Disney;Maleficent;Moana Waialiki;Luz Noceda;Stanford Pines;Stan Pines
+s Let It Go;Into the Unknown;Show Yourself;Do You Want to Build a Snowman;For the First Time in Forever;Love Is an Open Door;We Don't Talk About Bruno;We Dont Talk About Bruno;Surface Pressure;Dos Oruguitas;What Else Can I Do;How Far I'll Go;How Far Ill Go;You're Welcome Moana;Shiny Moana;We Know the Way;Hakuna Matata;Circle of Life;Can You Feel the Love Tonight;Be Prepared;I Just Can't Wait to Be King;A Whole New World;Friend Like Me;Arabian Nights;Prince Ali;Tale as Old as Time;Be Our Guest;Part of Your World;Under the Sea;Kiss the Girl;Poor Unfortunate Souls;I See the Light;When Will My Life Begin;I'll Make a Man Out of You;Ill Make a Man Out of You;Reflection Mulan;You've Got a Friend in Me;Youve Got a Friend in Me;Remember Me Coco;Un Poco Loco;Le Festin;The Incredits;If I Didn't Have You;Married Life;Carl and Ellie;When She Loved Me;Zero to Hero;I Won't Say I'm in Love;Go the Distance;Colors of the Wind;You'll Be in My Heart;Strangers Like Me;Bibbidi-Bobbidi-Boo;Once Upon a Dream;Someday My Prince Will Come;Heigh-Ho;When You Wish Upon a Star;The Bare Necessities;Bare Necessities;I Wan'na Be Like You;Supercalifragilisticexpialidocious;Chim Chim Cher-ee;Hellfire Disney;This Is Halloween;What's This;Oogie Boogie's Song;Sally's Song;He's a Pirate;Hes a Pirate;Davy Jones Theme;Hoist the Colours;One Day Pirates;Up Is Down;Jack Sparrow Theme;The Black Pearl;Gravity Falls Theme;Weirdmageddon;Phineas and Ferb Theme;Gitchee Gitchee Goo;Busted;Feed the Birds;A Spoonful of Sugar;Vuelie;Zero to Hero Hercules;Bundle of Joy;Try Everything;Hawaiian Roller Coaster Ride
+a Alan Menken;Lin-Manuel Miranda;Kristen Anderson-Lopez;Michael Giacchino;Randy Newman;Danny Elfman;Klaus Badelt
+@Marvel and DC|film
+n Avengers;Avengers Endgame;Infinity War;Marvel Studios;Spider-Man;Spiderman;Spider Man;Into the Spider-Verse;Across the Spider-Verse;Spider-Verse;Spiderverse;Iron Man;Captain America;Guardians of the Galaxy;Black Panther;WandaVision;Loki;Doctor Strange;X-Men;X Men 97;Deadpool;Venom;The Batman;Batman;The Dark Knight;Dark Knight;Joker Movie;Justice League;Wonder Woman;Man of Steel;Superman;Teen Titans;Arkham Knight;Invincible Show;The Boys;Aquaman;Peacemaker;Fantastic Four;Moon Knight;Agatha All Along
+c Miles Morales;Peter Parker;Gwen Stacy;Miguel O'Hara;Spider-Man 2099;Prowler Miles;Tony Stark;Steve Rogers;Thanos;Bruce Wayne;Harley Quinn;Agatha Harkness;Doctor Doom;Doc Ock;Green Goblin;Omni-Man;Homelander;Raven Teen Titans;Wanda Maximoff
+g Thanos;Prowler;Venom;Miles
+s The Avengers Theme;Avengers Theme;Portals;Vormir;Even for You;Sunflower Post Malone;Sunflower;What's Up Danger;Whats Up Danger;Spider-Man 2099 Theme;The Prowler;Falling Apart Spiderverse;Start a Band;Annihilate;Am I Dreaming;Calling Spiderverse;Self Love Coi Leray;Hummingbird Metro;Mona Lisa Dominic Fike;Agatha All Along;Loki Theme;Loki Green Theme;Ballad of the Witches Road;Molossus;Why So Serious;A Dark Knight;Like a Dog Chasing Cars;Batman Theme;The Batman Theme;Wonder Woman Theme;Flight Man of Steel;Superman Theme;Superman March;X-Men Theme;X-Men 97 Theme;Spider-Man Theme;Spiderman Theme;Pizza Theme;Pizza Time;Teen Titans Theme;No Way Home;Doctor Strange Theme;Can You Hear the Music;Bathroom Dance
+a Alan Silvestri;Daniel Pemberton;Natalie Holt;Hildur Guðnadóttir;Christophe Beck
+@Film music|film
+n Interstellar;Inception;Oppenheimer;Dune Movie;Dune Part Two;Titanic;Jurassic Park;Indiana Jones;Back to the Future;The Godfather;Godfather;Schindler's List;Schindlers List;Forrest Gump;Amelie;Amélie;La La Land;Gladiator;Twilight;The Hunger Games;Hunger Games;Rocky;James Bond;Mission Impossible;Pink Panther;Requiem for a Dream;Edward Scissorhands;Corpse Bride;Coraline;How to Train Your Dragon;Shrek;Kung Fu Panda;Despicable Me;Minions;Ghostbusters;Top Gun;The Good the Bad and the Ugly;Pulp Fiction;Kill Bill;Fight Club;Blade Runner;Blade Runner 2049;Tron Legacy;Tron;Terminator;Jaws;E.T.;Home Alone;Polar Express;The Greatest Showman;Greatest Showman;Barbie Movie;Avatar James Cameron;Matrix;The Matrix;Prince of Egypt;The Road to El Dorado;Drowning Love;Oboreru Knife;Intouchables;The Notebook;Goodbye Lenin;Pride and Prejudice;Phantom of the Opera;Les Miserables;Hamilton;Wicked;Wicked Musical;Heathers;Beetlejuice;Dear Evan Hansen;Six the Musical;Epic the Musical;EPIC The Musical;Mamma Mia;Grease;Chicago Musical;Cats Musical;The Sound of Music;Sweeney Todd;Rocky Horror
+c Hiccup and Toothless;Joel Barish;Darth Bond;Chasing Kou;Elphaba;Alexander Hamilton;Odysseus Epic;Vito Corleone;Edward and Bella
+s Cornfield Chase;No Time for Caution;Day One Interstellar;Stay Interstellar;S.T.A.Y.;First Step Interstellar;Interstellar Main Theme;Interstellar Theme;Mountains Interstellar;Time Hans Zimmer;Time Inception;Dream Is Collapsing;Mombasa;My Heart Will Go On;Rose Titanic;Jurassic Park Theme;Raiders March;Back to the Future Theme;Speak Softly Love;The Godfather Waltz;Godfather Theme;Theme from Schindlers List;Comptine d'un autre ete;Comptine dun autre ete;Comptine d'Un Autre Été;La Valse d'Amelie;City of Stars;Mia and Sebastian's Theme;Mia & Sebastian's Theme;Another Day of Sun;Now We Are Free;Bella's Lullaby;Bellas Lullaby;River Flows in You;The Hanging Tree;Hanging Tree;Gonna Fly Now;Eye of the Tiger;James Bond Theme;Skyfall;Mission Impossible Theme;Pink Panther Theme;The Pink Panther Theme;Lux Aeterna;Ice Dance;Victor's Piano Solo;Victors Piano Solo;The Piano Duet Corpse Bride;Test Drive;Romantic Flight;Forbidden Friendship;Oogway Ascends;All Star;Holding Out for a Hero;Fairytale Shrek;The Ecstasy of Gold;Ecstasy of Gold;Misirlou;Where Is My Mind;Tears in Rain;Vangelis Blade Runner;Derezzed;Terminator Theme;Carol of the Bells;Somewhere in My Memory;Never Enough;A Million Dreams;Rewrite the Stars;This Is Me;What Was I Made For;I'm Just Ken;Im Just Ken;Clubbed to Death;The Plagues;Deliver Us;Una Mattina;Fly Ludovico Einaudi;Dawn Pride and Prejudice;Music of the Night;Phantom of the Opera Theme;I Dreamed a Dream;On My Own Les Mis;Do You Hear the People Sing;One Day More;My Shot;You'll Be Back;Youll Be Back;Satisfied;Wait for It;Defying Gravity;Popular Wicked;No Good Deed;Candy Store;Dead Girl Walking;Waving Through a Window;Ruthlessness;Monster EPIC;Warrior of the Mind;Suffering EPIC;Get in the Water;Wouldn't You Like;Chariots of Fire;Moon River;Over the Rainbow;Somewhere Over the Rainbow;Singin in the Rain;The Entertainer;Main Title Halloween;Coraline Exploration;Other Father Song;Dreaming Coraline;End Credits Coraline
+a Hans Zimmer;Ennio Morricone;John Williams;James Horner;Yann Tiersen;Clint Mansell;Justin Hurwitz;John Powell;James Newton Howard;Vangelis;Howard Shore Film;Bruno Coulais;Ramin Djawadi;Alexandre Desplat;Thomas Newman;Carter Burwell;Dario Marianelli;Andrew Lloyd Webber;Stephen Schwartz;Jorge Rivera-Herrans;Benj Pasek
+@TV series|film
+n Game of Thrones;House of the Dragon;Stranger Things;Breaking Bad;Better Call Saul;The Office;Friends Theme;The Simpsons;Simpsons;Family Guy;South Park;Futurama;Rick and Morty;Adventure Time;Steven Universe;Regular Show;SpongeBob;Spongebob Squarepants;Avatar The Last Airbender;Last Airbender;Legend of Korra;My Little Pony;MLP;Doctor Who;Sherlock BBC;Succession;The Last of Us;Squid Game;Wednesday Netflix;Westworld;Peaky Blinders;Money Heist;La Casa de Papel;Dark Netflix;Severance;Twin Peaks;The X-Files;X-Files;Seinfeld;Thomas the Tank Engine;Peppa Pig;Paw Patrol;Teletubbies;Pingu;Tom and Jerry;Looney Tunes;Scooby Doo;Courage the Cowardly Dog;Ed Edd n Eddy;Dexter's Laboratory;The Powerpuff Girls;Over the Garden Wall;Smiling Friends;Bluey;Ben 10;Winx Club;Totally Spies;Miraculous Ladybug;Chernobyl;Fleabag;Bridgerton;The Mandela Catalogue;Tatort;Sandmann;Die Sendung mit der Maus;Löwenzahn;Biene Maja;Wickie
+c Jon Snow;Daenerys Targaryen;Arya Stark;Cersei Lannister;Walter White;Jesse Pinkman;Saul Goodman;Homer Simpson;Bart Simpson;Finn the Human;Marceline;Garnet Steven Universe;Squidward;Mr Krabs;Aang;Zuko;Uncle Iroh;Azula;Twilight Sparkle;Pinkie Pie;Rainbow Dash;Fluttershy;Eleven Stranger Things;Joel and Ellie;Wednesday Addams;Vecna;The Doctor Tardis
+g Zuko;Iroh;Squidward;Patrick;Marceline;Heisenberg;Vecna;Aang
+s Light of the Seven;The Rains of Castamere;Rains of Castamere;Game of Thrones Theme;The Night King;Truth GOT;Jenny of Oldstones;Stranger Things Theme;Kids Stranger Things;Breaking Bad Theme;The Office Theme;The Simpsons Theme;Family Guy Theme;Evil Morty Theme;For the Damaged Coda;Rick and Morty Theme;Come Along with Me;I'm Just Your Problem;Everything Stays;Remember You;Island Song;Stronger Than You;Love Like You;Here Comes a Thought;Other Friends;It's Over Isn't It;Its Over Isnt It;Change Your Mind;Sweet Victory;Striped Sweater;Stadium Rave;Rake Hornpipe;Grass Skirt Chase;Krusty Krab Rap;Campfire Song Song;Goofy Goober Rock;Leaves from the Vine;Safe Return;Avatar's Love;Last Agni Kai;Agni Kai;Discord MLP;Smile Song;This Day Aria;Winter Wrap Up;Doctor Who Theme;I Am the Doctor;Vale Decem;Succession Theme;The Last of Us Theme;All Gone TLOU;Pink Soldiers;Way Back Then;Fly Me to the Moon Squid Game;Paint It Black Wednesday;Bloody Mary Wednesday;Bella Ciao;Red Right Hand;Severance Theme;Laura Palmer's Theme;Seinfeld Theme;Thomas the Tank Engine Theme;Running Up That Hill;Into the Unknown Over the Garden Wall;Potatoes and Molasses;Miraculous Theme;My Jolly Sailor Bold;The Rake Hornpipe
+a Rebecca Sugar;Daniel Ingram;Jeremy Zuckerman;Gustavo Santaolalla;Murray Gold;Nicholas Britell;Vince Guaraldi;Kyle Dixon;Jung Jae-il
+@Memes and internet music|music
+n Meme Song;Memes;TikTok Song;Meme Compilation;Vine Song;YTPMV;Nyan Cat;Keyboard Cat;Skibidi;Skibidi Toilet;Italian Brainrot;Brainrot
+c Tralalero Tralala;Tung Tung Tung Sahur;Bombardiro Crocodilo;Ballerina Cappuccina;Shrek Meme
+s Rush E;Rush B;Rush A;Rush C;Rush D;Rush F;Never Gonna Give You Up;Rickroll;Rick Roll;Coffin Dance;Astronomia;Crab Rave;Sandstorm Darude;Darude Sandstorm;Trololo;Epic Sax Guy;Running in the 90s;Running in the 90's;Deja Vu Initial D;Gas Gas Gas;Caramelldansen;Dragostea Din Tei;Numa Numa;Shooting Stars Bag Raiders;We Are Number One;The Mine Song;Spooky Scary Skeletons;Take On Me Meme;Careless Whisper;Baka Mitai;Dame Da Ne;Fireflies Meme;Mii Channel;Mii Channel Theme;Mii Plaza;Wii Sports Theme;Wii Sports;Wii Shop Channel;Wii Shop;Wii Theme;Wii Channel;Elevator Music;Local Forecast;Monkeys Spinning Monkeys;Sneaky Snitch;Fluffing a Duck;Carefree Kevin;Scheming Weasel;Investigations;Yakety Sax;Benny Hill Theme;Curb Your Enthusiasm;Frolic;Directed by Robert B Weide;To Be Continued;Giga Chad Theme;Can You Feel My Heart;Gigachad;Metamorphosis Interworld;Phonk;Murder in My Mind;Close Eyes DVRST;Rave Dxrk;Funkytown Meme;Harlem Shake;What Does the Fox Say;Baby Shark;Pen Pineapple Apple Pen;PPAP;Friday Rebecca Black;Chocolate Rain;Peanut Butter Jelly Time;Nyan Cat Song;Nyanyanyanyanyanyanya;Megalovania Meme;John Cena Theme;And His Name Is John Cena;Allstar Meme;U Got That;Ievan Polkka Cat;Chipi Chipi Chapa Chapa;Dubidubidu;Oiiai;Spinning Cat;OIIA OIIA;Maxwell the Cat;Stockmarket;Thick of It;Thick of It KSI;Sigma Boy;Passo Bem Solto;Montagem;Bling-Bang-Bang-Born;Bling Bang Bang Born;Bad Piggies;Bad Piggies Theme;Angry Birds;Angry Birds Theme;Subway Surfers;Subway Surfers Theme;Flight of the Bumblebee Rush;Death Waltz;Circus Galop;Portal Radio;Gravity Falls Meme;Nokia Ringtone;Nokia Tune;Windows XP;Windows XP Startup;Discord Ringtone;Discord Call;Skype Ringtone;iPhone Ringtone;Marimba Ringtone;Samsung Ringtone;Over the Horizon;Opening iPhone;Cat Vibing;Toothless Dancing;Driftveil City Toothless
+a Sheet Music Boss;Kevin MacLeod;Rousseau;Marioverehrer;Dave Rodgers;Manuel Eurobeat
+@Classical|classical
+n Classical Piano;Nocturne Op;Etude Op;Prelude Op;Sonata Op;Klaviersonate;Opus Posthumous;BWV;Köchel;Goldberg Variations;Well-Tempered Clavier;Well Tempered Clavier;Das Wohltemperierte Klavier
+c Frederic Chopin;Ludwig van Beethoven;Wolfgang Amadeus Mozart;Johann Sebastian Bach;Franz Liszt;Claude Debussy;Sergei Rachmaninoff;Pyotr Tchaikovsky;Franz Schubert;Robert Schumann;Johannes Brahms;Antonio Vivaldi;Edvard Grieg;Erik Satie;Maurice Ravel;Giuseppe Verdi;Camille Saint-Saens;Johann Pachelbel;George Frideric Handel;Joseph Haydn;Felix Mendelssohn;Antonin Dvorak;Dmitri Shostakovich;Sergei Prokofiev;Igor Stravinsky;Alexander Scriabin;Domenico Scarlatti;Nikolai Rimsky-Korsakov;Modest Mussorgsky;Gustav Holst;Georges Bizet;Gioachino Rossini;Johann Strauss;Richard Wagner;Niccolo Paganini;Charles-Valentin Alkan;Carl Orff;Aram Khachaturian;Jacques Offenbach;Muzio Clementi;Friedrich Burgmuller;Carl Czerny;Christian Petzold;Scott Joplin;Isaac Albeniz;Leopold Godowsky;Moritz Moszkowski
+a Chopin;Beethoven;Mozart;Bach;Liszt;Debussy;Rachmaninoff;Rachmaninov;Tchaikovsky;Tschaikowski;Schubert;Schumann;Brahms;Vivaldi;Grieg;Satie;Ravel;Verdi;Saint-Saens;Saint Saens;Pachelbel;Handel;Händel;Haydn;Mendelssohn;Dvorak;Shostakovich;Prokofiev;Stravinsky;Scriabin;Scarlatti;Rimsky-Korsakov;Mussorgsky;Holst;Bizet;Rossini;Johann Strauss;Wagner;Paganini;Alkan;Orff;Khachaturian;Offenbach;Clementi;Burgmüller;Burgmuller;Czerny;Petzold;Joplin;Puccini;Monti;Boccherini;Elgar;Purcell;Hummel;Granados;Albeniz;Moszkowski;Fauré;Faure;Bartok;Einaudi;Ludovico Einaudi;Yiruma;Kapustin
+s Fur Elise;Für Elise;Fuer Elise;For Elise;Moonlight Sonata;Mondscheinsonate;Pathetique Sonata;Sonata Pathetique;Appassionata;Waldstein;Tempest Sonata;Hammerklavier;Ode to Joy;Symphony No 5;Symphony No 9;Symphony No 40;Turkish March;Rondo Alla Turca;Alla Turca;Eine Kleine Nachtmusik;Sonata Facile;Sonata No 16;Lacrimosa;Queen of the Night;Marriage of Figaro;Twinkle Twinkle Little Star Variations;Ah vous dirai-je Maman;Canon in D;Canon in D Major;Toccata and Fugue;Toccata and Fugue in D Minor;Prelude in C;Prelude in C Major;Air on the G String;Jesu Joy of Man's Desiring;Minuet in G;Minuet in G Major;Badinerie;Cello Suite No 1;Little Fugue;Invention No 1;Invention No 13;Invention No 8;Italian Concerto;Ballade No 1;Ballade No 2;Ballade No 3;Ballade No 4;Ballade No. 1;Fantaisie Impromptu;Fantasie Impromptu;Nocturne in E Flat;Nocturne No 2;Nocturne No 20;Nocturne in C Sharp Minor;Nocturne Op 9 No 2;Nocturne Op. 9 No. 2;Minute Waltz;Waltz in A Minor;Waltz in C Sharp Minor;Grande Valse Brillante;Raindrop Prelude;Prelude in E Minor;Revolutionary Etude;Winter Wind;Winter Wind Etude;Torrent Etude;Ocean Etude;Black Key Etude;Butterfly Etude;Aeolian Harp;Tristesse;Etude Op 10 No 4;Etude Op 10 No 3;Etude Op 25 No 11;Heroic Polonaise;Polonaise Heroique;Military Polonaise;Funeral March;Marche Funebre;Barcarolle;Scherzo No 2;Andante Spianato;La Campanella;Campanella;Liebestraum;Liebestraum No 3;Liebestraume;Hungarian Rhapsody;Hungarian Rhapsody No 2;Un Sospiro;Mephisto Waltz;Consolation No 3;Totentanz;Mazeppa;Feux Follets;Transcendental Etude;Clair de Lune;Arabesque No 1;Reverie Debussy;Golliwogg's Cakewalk;Golliwog's Cakewalk;Girl with the Flaxen Hair;La Fille aux Cheveux de Lin;Gymnopedie;Gymnopedie No 1;Gymnopédie No.1;Gnossienne;Gnossienne No 1;Je Te Veux;Prelude in G Minor;Prelude in C Sharp Minor;Piano Concerto No 2;Piano Concerto No 3;Vocalise;Rhapsody on a Theme of Paganini;Moment Musicaux;Swan Lake;The Nutcracker;Nutcracker;Dance of the Sugar Plum Fairy;Sugar Plum Fairy;Waltz of the Flowers;Russian Dance;Trepak;1812 Overture;Romeo and Juliet Overture;In the Hall of the Mountain King;Hall of the Mountain King;Morning Mood;Anitra's Dance;Peer Gynt;Wedding Day at Troldhaugen;Four Seasons;Winter Vivaldi;Summer Vivaldi;Spring Vivaldi;Storm Vivaldi;Four Seasons Summer;Danse Macabre;Carnival of the Animals;The Swan;Aquarium;Flight of the Bumblebee;Night on Bald Mountain;Pictures at an Exhibition;Great Gate of Kiev;Mars Bringer of War;The Planets;Jupiter Bringer of Jollity;Habanera;Carmen;Toreador Song;Les Toreadors;Carmen Overture;William Tell Overture;William Tell;William Tell Finale;Barber of Seville;Blue Danube;The Blue Danube;Radetzky March;Ride of the Valkyries;Bridal Chorus;Wedding March;O Fortuna;Carmina Burana;Sabre Dance;Can Can;Can-Can;Galop Infernal;Orpheus in the Underworld;La donna e mobile;La donna è mobile;Nessun Dorma;Dies Irae;Requiem Verdi;Triumphal March;Hallelujah Chorus;Messiah;Sarabande;Passacaglia;Hungarian Dance No 5;Hungarian Dance;Brahms Lullaby;Lullaby Brahms;Erlkonig;Erlkönig;Ave Maria;Serenade Schubert;Standchen;Ständchen;Impromptu No 3;Impromptu Op 90;Trout Quintet;Military March;Traumerei;Träumerei;The Wild Horseman;Songs Without Words;New World Symphony;Symphony No 9 New World;Humoresque;Slavonic Dance;Waltz No 2;The Second Waltz;Second Waltz;Dance of the Knights;Montagues and Capulets;Peter and the Wolf;Rite of Spring;Firebird;Bolero;Pavane;Jeux d'eau;Gaspard de la Nuit;Scarbo;Le Tombeau de Couperin;Csardas;Caprice No 24;Trumpet Voluntary;Pomp and Circumstance;Sonatina Clementi;Le Festin d'Esope;Comme le Vent;Asturias;Recuerdos de la Alhambra;Adagio in G Minor;Adagio for Strings;Nuvole Bianche;Una Mattina;Experience Einaudi;I Giorni;Divenire;Kiss the Rain;Maple Leaf Rag;The Entertainer;Solace Joplin;Elite Syncopations;Pineapple Rag;Rhapsody in Blue;Entry of the Gladiators;Entrance of the Gladiators;The Skaters Waltz;Dolly Suite;Prelude Bach;Tarantella;Bourree in E Minor;Solfeggietto;Rondo a Capriccio;Rage Over a Lost Penny
+@Christmas and holidays|music
+n Christmas;Xmas;Weihnachten;Weihnachtslied;Christmas Song;Halloween Song;Happy Birthday;New Year Song
+s Jingle Bells;Silent Night;Stille Nacht;O Tannenbaum;Oh Tannenbaum;O Du Fröhliche;Leise rieselt der Schnee;Alle Jahre wieder;Ihr Kinderlein kommet;Lasst uns froh und munter sein;Kling Glöckchen;Schneeflöckchen Weißröckchen;In der Weihnachtsbäckerei;All I Want for Christmas Is You;Last Christmas;Feliz Navidad;Let It Snow;Jingle Bell Rock;Rockin Around the Christmas Tree;Deck the Halls;We Wish You a Merry Christmas;O Holy Night;Joy to the World;The First Noel;Santa Claus Is Coming to Town;Rudolph the Red-Nosed Reindeer;Frosty the Snowman;Winter Wonderland;White Christmas;Little Drummer Boy;God Rest Ye Merry Gentlemen;Hark the Herald Angels Sing;Sleigh Ride;It's Beginning to Look a Lot Like Christmas;What Child Is This;Fairytale of New York;Driving Home for Christmas;Wonderful Christmastime;Underneath the Tree;Happy Birthday to You;Zum Geburtstag viel Glück;Auld Lang Syne;Monster Mash;Trans-Siberian Orchestra;Wizards in Winter;Christmas Eve Sarajevo
+@Folk, anthems and children's songs|music
+n National Anthem;Nationalhymne;Folk Song;Volkslied;Kinderlied;Nursery Rhyme;Children's Song
+s Deutschlandlied;Einigkeit und Recht und Freiheit;Star-Spangled Banner;Star Spangled Banner;La Marseillaise;Soviet Anthem;Soviet National Anthem;USSR Anthem;USSR National Anthem;God Save the King;God Save the Queen;Himno Nacional;Katyusha;Kalinka;Hava Nagila;Greensleeves;Scarborough Fair;Danny Boy;Amazing Grace;Yankee Doodle;Twinkle Twinkle Little Star;Mary Had a Little Lamb;Old MacDonald;London Bridge;Row Row Row Your Boat;Frere Jacques;Bruder Jakob;Alle meine Entchen;Hänschen klein;Haenschen klein;Alle Vögel sind schon da;Backe backe Kuchen;Fuchs du hast die Gans gestohlen;Der Mond ist aufgegangen;Wheels on the Bus;Itsy Bitsy Spider;Hot Cross Buns;Chopsticks;Heart and Soul;When the Saints Go Marching In;Oh Susanna;Auld Lang Syne Folk;Drunken Sailor;Wellerman;Bella Ciao Folk;Erika;Sakura Sakura;La Cucaracha;Flohwalzer;Guten Abend gut Nacht;The Internationale;Dixie;Battle Hymn of the Republic;Rasputin Folk;Polyushko Polye
+@Drum beats|music
+n Drum Beat;Drum Solo;Drum Loop;Drum Cover;Drum Groove;Drumbeat;Breakbeat;Drum Fill
+s Arena Rock;Boom Bap;Drum and Bass;Funk Machine;Metal Storm;Amen Break;Funky Drummer;Drum Solo;Blast Beat
+@Yakuza and Sega|game
+n Yakuza;Yakuza 0;Yakuza Kiwami;Like a Dragon;Ryu ga Gotoku;Judgment Sega;龍が如く
+c Kazuma Kiryu;Goro Majima;Ichiban Kasuga;Taiga Saejima;Akira Nishikiyama;Keiji Shibusawa
+g Kiryu;Majima;Ichiban;Nishikiyama
+s Baka Mitai Yakuza;Judgement Yakuza;24-Hour Cinderella;24 Hour Cinderella;Friday Night Yakuza;Receive You;Receive You Reborn;Pledge of Demon;Machinegun Kiss;Otometal My Life;Today Is a Diamond;Hell Stew;I'm Gonna Make Her Mine;Fly Yakuza;For Whose Sake;Unwavering Belief;Two Dragons
+@Danganronpa and Ace Attorney|game
+n Danganronpa;Danganronpa V3;Danganronpa 2;Ace Attorney;Phoenix Wright;Gyakuten Saiban;Professor Layton;Zero Escape;AI Somnium;ダンガンロンパ;逆転裁判
+c Monokuma;Makoto Naegi;Nagito Komaeda;Junko Enoshima;Kokichi Ouma;Kaede Akamatsu;Shuichi Saihara;Hajime Hinata;Chiaki Nanami;Kyoko Kirigiri;Miles Edgeworth;Maya Fey;Franziska von Karma;Godot Ace Attorney;Apollo Justice;Mia Fey;Detective Gumshoe;Dahlia Hawthorne;Larry Butz;Simon Blackquill
+g Monokuma;Junko;Kokichi;Edgeworth;Kaede;Nagito;Godot
+s Mr Monokuma's Lesson;Mr Monokumas Lesson;Beautiful Dead;Box 15;Trial Underground;Despair Pollution;Class Trial;Hope vs Despair;Punishment Danganronpa;Never Say Never Danganronpa;Objection!;Objection 2001;Cornered;Pursuit Cornered;Pursuit Ace Attorney;Turnabout Sisters;The Fragrance of Dark Coffee;Fragrance of Dark Coffee;Great Revival;Steel Samurai;The Steel Samurai;Godot's Theme;Investigation Core;Questioning Moderato;Questioning Allegro;Apollo Justice Objection;Layton's Theme;Professor Layton Theme;Puzzles Layton
+a Masafumi Takada;Masakazu Sugimori;Noriko Iwadare;Tomohito Nishiura
+@Phonk, electronic and NCS|music
+n NCS;NoCopyrightSounds;Monstercat;Dubstep;Eurobeat;Initial D;Hardstyle;Breakcore
+s Fade Alan Walker;Faded;Alone Alan Walker;Unity TheFatRat;Monody;The Calling TheFatRat;Fly Away TheFatRat;Xenogenesis;Time Lapse TheFatRat;Windfall TheFatRat;Invincible DEAF KEV;On & On Cartoon;On and On Cartoon;Why We Lose;Sky High Elektronomia;Symphony of Science;Spectre Alan Walker;Force Alan Walker;Hope Tobu;Candyland Tobu;Infectious Tobu;Cloud 9 Tobu;Animals Martin Garrix;Strobe;Levels Avicii;Bangarang;Scary Monsters and Nice Sprites;Night of Fire;Deja Vu Dave Rodgers;Beat of the Rising Sun;Space Boy Eurobeat;Rage Your Dream;Goodbye to a World;Shelter Porter Robinson;Language Porter Robinson;Pumped Up Kicks Dubstep;Tetris Dubstep;End of Line;Aerodynamic;Something Comforting;Resonance HOME;Memory Reboot;After Dark Mr Kitty;Sweater Weather Phonk;Sahara Hensonn;Midnight City
+a TheFatRat;Alan Walker;Tobu;Elektronomia;DEAF KEV;Cartoon Band;Marshmello;Skrillex;Avicii;Daft Punk;Deadmau5;Porter Robinson;Madeon;Virtual Riot;Pegboard Nerds;Martin Garrix;Darude;Knife Party;Pendulum;Kordhell;Interworld;Dxrk;DVRST;The Prodigy;Vicetone;Tony Igy
+@KPop Demon Hunters|film
+n KPop Demon Hunters;K-Pop Demon Hunters;Kpop Demonhunters
+c Rumi Zoey Mira;Jinu Demon Hunters
+s How It's Done;What It Sounds Like;Your Idol Saja Boys;Takedown HUNTRIX;Golden HUNTRIX;Soda Pop Saja Boys
+t Golden;Soda Pop;Your Idol;Takedown;Free
+a HUNTR/X;Huntrix;Saja Boys;EJAE
+@Solo Leveling|anime
+n Solo Leveling;Ore dake Level Up na Ken;Only I Level Up;나 혼자만 레벨업
+c Sung Jin-Woo;Sung Jinwoo;Cha Hae-In;Shadow Monarch
+g Jinwoo;Igris;Beru
+s DARK ARIA;Dark Aria LV2;ReawakeR;LEveL
+@Inuyasha|anime
+n Inuyasha;Yashahime;犬夜叉
+c Kagome Higurashi;Sesshomaru;Kikyo Inuyasha;Naraku
+s Affections Touching Across Time;Futari no Kimochi;Change the World V6;Fukai Mori Do As Infinity;To Loves End
+a Kaoru Wada
+@Sailor Moon|anime
+n Sailor Moon;Bishoujo Senshi Sailor Moon;Pretty Soldier Sailor Moon;Pretty Guardian Sailor Moon;Sailor Moon Crystal;美少女戦士セーラームーン
+c Usagi Tsukino;Tuxedo Mask;Sailor Mars;Sailor Venus;Sailor Mercury;Sailor Jupiter;Chibiusa
+s Moonlight Densetsu;Moonlight Legend
+@KonoSuba|anime
+n KonoSuba;Kono Subarashii Sekai ni Shukufuku wo;この素晴らしい世界に祝福を
+c Megumin;Darkness KonoSuba;Aqua KonoSuba;Kazuma Satou
+s Fantastic Dreamer;Tomorrow Machico;Chiisana Boukensha
+@Bunny Girl Senpai|anime
+n Bunny Girl Senpai;Seishun Buta Yarou;Rascal Does Not Dream
+c Mai Sakurajima;Sakuta Azusagawa
+s Fukashigi no Carte;Fukashigi no Karte;Kimi no Sei
+@Kaguya-sama Love Is War|anime
+n Kaguya-sama;Kaguya sama;Love Is War Kaguya;Kaguya-sama wa Kokurasetai
+c Kaguya Shinomiya;Chika Fujiwara;Miyuki Shirogane
+s Chikatto Chika Chika;Love Dramatic;DADDY DADDY DO;GIRI GIRI;Sentimental Crisis;My Nonfiction
+a Masayuki Suzuki
+@Seven Deadly Sins|anime
+n Seven Deadly Sins;Nanatsu no Taizai;七つの大罪
+c Meliodas;Escanor;Ban Seven Deadly Sins
+s Perfect Time
+@Black Clover|anime
+n Black Clover;ブラッククローバー
+c Asta Black Clover;Yuno Grinberryall;Yami Sukehiro
+s Black Catcher;Black Rover;Haruka Mirai;Paint It Black BiSH;Grandeur Snow Man
+@Tomb Raider|game
+n Tomb Raider
+c Lara Croft

@@ -1,0 +1,12 @@
+Everything is in this folder.
+
+Music Player.exe     The app
+songs                Your songs. Put MIDI, macro and sheet files here, or drop them into the window.
+songs\Playlists      One folder for each playlist
+library.json         Favorites, playlists, play counts and the settings of each song
+settings.json        Hotkeys, looks and options
+smart.json           What the smart sorter learned from you
+knowledge.bin        Facts for the smart sorter. Downloaded from Wikidata when it is first needed.
+
+To move the app to another PC, copy the whole folder.
+Uninstalling removes the app and keeps your songs and settings.

@@ -1,0 +1,10 @@
+target/
+dist/
+songs/
+Old version */
+settings.json
+library.json
+smart.json
+knowledge.bin
+error.txt
+*.log
